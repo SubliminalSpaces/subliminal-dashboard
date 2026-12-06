@@ -8,6 +8,9 @@
   },
   "scripts": {
     "dev": "vite",
+    "prepare:geography": "node scripts/prepare-geography.js",
+    "import:publication": "node scripts/import-publication.js",
+    "submissions:review": "node scripts/review-submissions.js",
     "format:check": "prettier --check .",
     "lint": "eslint . --max-warnings=0",
     "test": "node --test",
@@ -23,5 +26,14 @@
     "eslint": "10.16.0",
     "prettier": "3.8.3",
     "vite": "7.3.8"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@vercel/blob": "2.9.0",
+    "maplibre-gl": "6.21.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
   }
 }

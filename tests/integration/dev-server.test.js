@@ -11,7 +11,13 @@ test("the dev server serves the dashboard and the disabled submission API", asyn
 
   const page = await globalThis.fetch(origin);
   assert.equal(page.status, 200);
-  assert.match(await page.text(), /<h1>Subliminal Spaces<\/h1>/);
+  assert.match(
+    await page.text(),
+    /<script type="module" src="\/src\/main\.jsx">/,
+  );
+  const entry = await globalThis.fetch(new URL("/src/main.jsx", origin));
+  assert.equal(entry.status, 200);
+  assert.match(await entry.text(), /createRoot/);
 
   for (const path of ["/api/submissions?test=1", "/api/submissions/upload"]) {
     const response = await globalThis.fetch(new URL(path, origin), {

@@ -3,6 +3,7 @@ import submissions from "./api/submissions.js";
 
 export default defineConfig({
   server: { host: "127.0.0.1" },
+  esbuild: { jsx: "automatic" },
   plugins: [
     {
       name: "local-submissions",

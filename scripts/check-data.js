@@ -124,11 +124,27 @@ export async function validateRelease(directory, expectedId) {
     `Unlisted publication files: ${[...bundleFiles].join(", ")}`,
   );
   const referencedMedia = new Set(
-    stimuli.flatMap(({ media }) =>
-      media
-        ? [media.thumbnail, media.display, media.audio].filter(Boolean)
-        : [],
-    ),
+    stimuli.flatMap(({ id, media, modality, mediaVerification }) => {
+      if (!media) return [];
+      assert.equal(
+        mediaVerification,
+        "verified",
+        `Unverified media for stimulus ${id}`,
+      );
+      assert.equal(
+        Boolean(media.audio),
+        modality === "audio",
+        `Media modality mismatch for stimulus ${id}`,
+      );
+      const paths = [media.thumbnail, media.display, media.audio].filter(
+        Boolean,
+      );
+      assert(
+        paths.every((path) => path.startsWith(`media/${id}-`)),
+        `Media path does not match stimulus ${id}`,
+      );
+      return paths;
+    }),
   );
   assert.deepEqual(
     referencedMedia,
@@ -168,7 +184,9 @@ export async function checkPublications(directory) {
   );
   for (const release of releases) {
     assert(
-      release.isDirectory() && releaseId.test(release.name),
+      release.isDirectory() &&
+        releaseId.test(release.name) &&
+        !/^synthetic[-_]/i.test(release.name),
       `Invalid release entry: ${release.name}`,
     );
     await validateRelease(join(releasesDirectory, release.name), release.name);
@@ -271,10 +289,37 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     }
     case "geography": {
       const present = await checkGeography(join(publicDirectory, "geography"));
+      assert(
+        present,
+        "The atlas requires verified station and route geography",
+      );
+      const basemap = JSON.parse(
+        await readFile(
+          join(publicDirectory, "cartography/boroughs.geojson"),
+          "utf8",
+        ),
+      );
+      checkFeatures(
+        basemap,
+        "name",
+        (geometry) =>
+          geometry?.type === "MultiPolygon" &&
+          geometry.coordinates.length &&
+          geometry.coordinates.every(
+            (polygon) =>
+              polygon.length &&
+              polygon.every(
+                (ring) => ring.length >= 4 && ring.every(validPosition),
+              ),
+          ),
+      );
+      assert.equal(
+        basemap.features.length,
+        5,
+        "The basemap must cover all five boroughs",
+      );
       process.stdout.write(
-        present
-          ? "Validated static geography.\n"
-          : "No public geography present.\n",
+        "Validated static geography and shoreline basemap.\n",
       );
       break;
     }
