@@ -11,6 +11,8 @@ GitHub Actions checks every push and pull request. Vercel’s Git integration bu
 
 GitHub Free supports these protections for public repositories. Private repositories may require an eligible GitHub plan. If protection is unavailable, enforce release gating on Vercel by keeping automatic `main` deployments disabled and using the exact-SHA production procedure below. PRs and CI still work, but GitHub cannot enforce the merge restriction in that configuration. [GitHub ruleset availability and settings](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets)
 
+The current `SubliminalSpaces/subliminal-dashboard` repository is private and organization-owned. GitHub reported that rulesets and classic branch protection are unavailable on its current plan. Keep the exact-SHA production procedure in use and have maintainers verify CI before merging PRs.
+
 ## Vercel project setup
 
 1. In Vercel select **Add New → Project** and import the dashboard’s GitHub repository. Install or authorize the Vercel GitHub App for this repository if prompted. For a GitHub organization, the app may need an organization owner’s approval.
@@ -18,7 +20,7 @@ GitHub Free supports these protections for public repositories. Private reposito
 3. Set **Settings → Environments → Production → Branch Tracking** to `main`. Keep `git.deploymentEnabled.main` set to `false` in `vercel.json` for the default workflow. Leave the project’s Ignored Build Step on **Automatic** to allow feature-branch deployments. Confirm **Settings → Git** lists the intended repository.
 4. In **Deployment Protection**, use **Vercel Authentication** with **Standard Protection** for Preview and generated deployment URLs. Use the project’s default Vercel production domain if you have no custom domain. Verify that pushing to `main` does not create a new automatic production deployment.
 
-Vercel Hobby restricts Git deployments from private organization repositories and may reject commits from collaborators whose Git identity is ineligible for the project. Check the project’s Git connection and the owner’s linked GitHub identity. An eligible personal repository can keep the source private without a paid plan. Use a public repository only if project policy permits the entire Git history to be public. If the existing repository cannot be connected on Hobby, use the staged CLI procedure below from a verified GitHub commit. Automatic Git previews require an eligible direct connection. [Vercel Git requirements](https://vercel.com/docs/git) · [Deployment protection](https://vercel.com/docs/deployment-protection)
+Vercel Hobby does not offer direct Git deployment from this private organization repository. To keep the current repository private on the free plan, create or link an unconnected Vercel project with `vercel link` and use the CLI Preview and staged production procedures below. For automatic Git previews on Hobby, the GitHub repository and commit authors must be eligible for the direct integration. An eligible personal repository can keep the source private without a paid plan. Use a public repository only if project policy permits the entire Git history to be public. [Vercel Git requirements](https://vercel.com/docs/git) · [Deployment protection](https://vercel.com/docs/deployment-protection)
 
 ## Environment variables
 
@@ -36,6 +38,8 @@ Keep Blob and Turnstile secrets out of GitHub Actions, Git, and every `VITE_` va
 ## Preview deployments
 
 Push a feature branch and open a PR. Use the Vercel Preview link on the PR to review that revision. For an external fork, Vercel may require maintainer authorization before creating the Preview. Check the Preview’s environment label and confirm that a POST to `/api/submissions` and any nested submission route returns 503 from the application when authenticated.
+
+With an unconnected Vercel project, a maintainer can run `vercel deploy` from a clean checkout of the reviewed feature-branch or PR SHA, using the linked project. The command creates a Preview with the Preview environment variables. Share the resulting URL with reviewers who have access to the project.
 
 Keep draft research exports outside the dashboard checkout’s public directories and Git history. Vercel builds Previews independently of GitHub Actions. The Vercel build runs the same static data validation, so a bundle rejected by that validator also fails the Preview build.
 
