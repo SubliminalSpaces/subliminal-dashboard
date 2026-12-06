@@ -1,0 +1,26 @@
+{
+  "name": "subliminal-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings=0",
+    "test": "node --test",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:integration": "node --test \"tests/integration/*.test.js\"",
+    "validate:publication": "node scripts/check-data.js publication",
+    "test:geography": "node --test \"tests/geography/*.test.js\" && node scripts/check-data.js geography",
+    "build": "npm run validate:publication && node scripts/check-data.js geography && vite build"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "ajv": "8.20.0",
+    "eslint": "10.16.0",
+    "prettier": "3.8.3",
+    "vite": "7.3.8"
+  }
+}
