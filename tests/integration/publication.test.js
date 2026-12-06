@@ -9,7 +9,7 @@ import { checkPublications } from "../../scripts/check-data.js";
 async function fixture(t) {
   const root = await mkdtemp(join(tmpdir(), "dashboard-publication-"));
   t.after(() => rm(root, { force: true, recursive: true }));
-  const releaseId = "synthetic-test-release";
+  const releaseId = "fixture-test-release";
   const approvedAt = "2026-01-01T00:00:00Z";
   const release = join(root, "releases", releaseId);
   const manifest = {

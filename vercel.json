@@ -4,6 +4,11 @@
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/submissions.js": {
+      "includeFiles": "public/geography/stations.geojson"
+    }
+  },
   "git": {
     "deploymentEnabled": {
       "main": false
@@ -13,6 +18,10 @@
     {
       "source": "/api/submissions/:path+",
       "destination": "/api/submissions"
-    }
+    },
+    { "source": "/analytics", "destination": "/index.html" },
+    { "source": "/research", "destination": "/index.html" },
+    { "source": "/contribute", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" }
   ]
 }

@@ -30,16 +30,19 @@ This repository is public, so the private organization repository restriction de
 
 ## Environment variables
 
-Set these through **Vercel → Project Settings → Environment Variables** using the **Preview** and **Production** scopes individually. The submission handler in this scaffold always returns HTTP 503. The names in `.env.example` are reserved for the eventual submission implementation.
+Set these through **Vercel → Project Settings → Environment Variables** using the **Preview** and **Production** scopes individually. The form and API are disabled unless Production is explicitly enabled and configured.
 
-| Variable                  | Preview                                                                                     | Production                                                                                            |
-| ------------------------- | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `SUBMISSIONS_ENABLED`     | `false` or unset.                                                                           | `false` or unset until a real submission service is configured and ready.                             |
-| `BLOB_READ_WRITE_TOKEN`   | Unset by default. Use a distinct private test store if a future integration test needs one. | Unset until submissions are enabled. Then use the server-side token for the private production store. |
-| `TURNSTILE_SECRET_KEY`    | Unset by default. For future live testing, use a separate test widget and secret.           | Unset until submissions are enabled. Then use the production widget’s server-side secret.             |
-| `VITE_TURNSTILE_SITE_KEY` | Unset by default. Use the public key of the Preview test widget when needed.                | Use the production widget’s public site key when the client is integrated.                            |
+| Variable                  | Preview           | Production                                                                                                    |
+| ------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| `SUBMISSIONS_ENABLED`     | `false` or unset. | Set `true` only when the form is ready to receive submissions.                                                |
+| `BLOB_READ_WRITE_TOKEN`   | Unset.            | Use the server-side token scoped to the private production store.                                             |
+| `TURNSTILE_SECRET_KEY`    | Unset.            | Use the production widget’s server-side secret.                                                               |
+| `VITE_TURNSTILE_SITE_KEY` | Unset.            | Use the production widget’s public site key.                                                                  |
+| `SUBMISSIONS_HOSTNAME`    | Unset.            | Set the exact host configured on the widget, for example `subliminal-dashboard.vercel.app`, without a scheme. |
+| `SUBMISSIONS_RATE_SALT`   | Unset.            | Set a random server-side secret for private per-IP rate counter keys.                                         |
+| `SUBMISSIONS_INVITE_CODE` | Unset.            | Optional server-side invitation code for restricted rollout.                                                  |
 
-Keep Blob and Turnstile secrets out of GitHub Actions, Git, and every `VITE_` variable. The workflow uses fixtures and a mock HTTP response and has only read access to the repository. When adding submission handlers, check both the deployment environment and the enable flag before processing any request or calling external services. Changing Vercel environment variables takes effect on a new deployment. [Vercel environment variables](https://vercel.com/docs/environment-variables)
+Keep Blob and Turnstile secrets out of GitHub Actions, Git, and every `VITE_` variable. The workflow uses fixtures and a mock HTTP response and has only read access to the repository. Changing Vercel environment variables takes effect on a new deployment. Once enabled, test the Turnstile widget and a private JPG or PNG upload on the configured hostname. The form caps photographs at 4 MiB to fit the Vercel request body limit. [Vercel environment variables](https://vercel.com/docs/environment-variables)
 
 ## Preview deployments
 
@@ -54,9 +57,9 @@ Keep draft research exports outside the dashboard checkout’s public directorie
 ## Publication and geography gates
 
 - Validate and approve the bundle in the Subliminal Engine before opening the dashboard PR. Follow the engine’s `docs/PUBLICATION.md`, including its disclosure and media permissions review. The dashboard checks the engine’s v2 schemas, approval metadata, the exact file inventory, SHA-256 hashes, and media references. Approval metadata and hashes cannot establish whether a human reviewed the release. Review the corresponding engine approval record in the PR.
-- Put each approved bundle under `public/data/releases/<releaseId>/` with its bytes intact and select it using `public/data/active-release.json` with `{"releaseId":"<releaseId>"}`. CI and Vercel verify every retained bundle because any file under `public/` can be requested directly. Deployable research data belongs in this directory. The schema snapshot comes from `src/publication/schema.js` at engine revision `1fa861709b4cd5bdc497975e53fed52568c93fdc`.
+- Use `npm run import:publication -- <approved-release-directory>` to copy an approved bundle into `public/data/releases/<releaseId>/` and atomically activate it in `public/data/active-release.json`. CI and Vercel verify every retained bundle because any file under `public/` can be requested directly. The schema snapshot comes from `src/publication/schema.js` at engine revision `1fa861709b4cd5bdc497975e53fed52568c93fdc`.
 - Put normalized subway geography under `public/geography/`. Supply both `stations.geojson` (one Point per unique `properties.stationId`) and `routes.geojson` (one LineString or MultiLineString per unique `properties.routeId`). The gate checks collection shape, unique IDs, coordinate ranges, and route geometry. Verify source provenance and network completeness when importing the official datasets.
-- The first build can ship the static shell with both directories absent. CI exercises the validators against synthetic test data and reports when deployed assets are absent. Synthetic fixtures stay outside `public/`.
+- The atlas requires the checked-in geography and shoreline assets. It can run without a research publication and shows research empty states in that configuration. Synthetic fixtures stay outside `public/`.
 
 ## Production
 
