@@ -19,7 +19,7 @@ The [Require dashboard CI on main ruleset](https://github.com/SubliminalSpaces/s
 
 ## Vercel project setup
 
-The [dashboard project in Vercel](https://vercel.com/alexander-freedmans-projects/subliminal-dashboard) uses Node.js 22, Vite, and Vercel Authentication. To connect GitHub, grant the Vercel GitHub App access to `SubliminalSpaces/subliminal-dashboard` in the organization and connect it under the existing project's **Settings → Git**. This grant is separate from signing in to Vercel.
+The [dashboard project in Vercel](https://vercel.com/alexander-freedmans-projects/subliminal-dashboard) is connected to `SubliminalSpaces/subliminal-dashboard` and uses Node.js 22, Vite, and Vercel Authentication. The [production dashboard](https://subliminal-dashboard.vercel.app) uses the project's Vercel-provided domain. To restore the Git connection, grant the organization’s Vercel GitHub App access to the repository and connect it under **Settings → Git**. This grant is separate from signing in to Vercel.
 
 1. In Vercel select **Add New → Project** and import the dashboard’s GitHub repository. Install or authorize the Vercel GitHub App for this repository if prompted. For a GitHub organization, the app may need an organization owner’s approval.
 2. Use the repository root and the **Vite** framework preset. Select **Node.js 22.x** to match `.nvmrc` and `package.json`. Use the checked-in install command `npm ci`, build command `npm run build`, and output directory `dist`. The build runs both data validators before writing output.
