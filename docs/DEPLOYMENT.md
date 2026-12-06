@@ -2,6 +2,10 @@
 
 GitHub Actions checks every push and pull request. Vercel’s Git integration builds feature branches and pull requests as Previews. The checked-in Vercel configuration disables automatic deployments from `main`. The default production path is a maintainer release of the exact `main` commit whose push CI passed.
 
+## Local development
+
+With Node.js 22 installed, run `npm ci` once and then `npm run dev`. Open `http://127.0.0.1:5173` or the URL Vite prints if that port is occupied. Vite reloads the dashboard as files change. The local server uses the same disabled submission handler as Vercel. A POST to `/api/submissions` or a nested submission route returns HTTP 503. Local testing requires no Vercel account, Blob token, or Turnstile secret.
+
 ## GitHub setup
 
 1. Push the initial project and `package-lock.json` to `main`. In **Actions**, confirm the **CI** workflow completes and reports **Dashboard quality gates**.

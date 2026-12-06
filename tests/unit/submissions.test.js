@@ -3,25 +3,21 @@ import { test } from "node:test";
 import submissions from "../../api/submissions.js";
 
 test("the submission handler fails closed with a non-cacheable response", () => {
-  const result = {};
-  submissions(
-    { method: "POST" },
-    {
-      setHeader(name, value) {
-        result[name] = value;
-      },
-      status(code) {
-        result.status = code;
-        return this;
-      },
-      json(body) {
-        result.body = body;
-      },
+  const headers = {};
+  const response = {
+    setHeader(name, value) {
+      headers[name] = value;
     },
-  );
-  assert.deepEqual(result, {
+    end(body) {
+      this.body = JSON.parse(body);
+    },
+  };
+  submissions({ method: "POST" }, response);
+
+  assert.equal(response.statusCode, 503);
+  assert.deepEqual(headers, {
     "Cache-Control": "no-store",
-    status: 503,
-    body: { error: "Submissions are disabled." },
+    "Content-Type": "application/json; charset=utf-8",
   });
+  assert.deepEqual(response.body, { error: "Submissions are disabled." });
 });

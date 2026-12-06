@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { URL } from "node:url";
+import { createServer } from "vite";
+
+test("the dev server serves the dashboard and the disabled submission API", async (t) => {
+  const server = await createServer({ logLevel: "silent" });
+  t.after(() => server.close());
+  await server.listen(0);
+  const [origin] = server.resolvedUrls.local;
+
+  const page = await globalThis.fetch(origin);
+  assert.equal(page.status, 200);
+  assert.match(await page.text(), /<h1>Subliminal Spaces<\/h1>/);
+
+  for (const path of ["/api/submissions?test=1", "/api/submissions/upload"]) {
+    const response = await globalThis.fetch(new URL(path, origin), {
+      method: "POST",
+    });
+    assert.equal(response.status, 503);
+    assert.equal(response.headers.get("cache-control"), "no-store");
+    assert.deepEqual(await response.json(), {
+      error: "Submissions are disabled.",
+    });
+  }
+});
