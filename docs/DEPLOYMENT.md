@@ -19,6 +19,8 @@ The [Require dashboard CI on main ruleset](https://github.com/SubliminalSpaces/s
 
 ## Vercel project setup
 
+The [dashboard project in Vercel](https://vercel.com/alexander-freedmans-projects/subliminal-dashboard) uses Node.js 22, Vite, and Vercel Authentication. To connect GitHub, grant the Vercel GitHub App access to `SubliminalSpaces/subliminal-dashboard` in the organization and connect it under the existing project's **Settings → Git**. This grant is separate from signing in to Vercel.
+
 1. In Vercel select **Add New → Project** and import the dashboard’s GitHub repository. Install or authorize the Vercel GitHub App for this repository if prompted. For a GitHub organization, the app may need an organization owner’s approval.
 2. Use the repository root and the **Vite** framework preset. Select **Node.js 22.x** to match `.nvmrc` and `package.json`. Use the checked-in install command `npm ci`, build command `npm run build`, and output directory `dist`. The build runs both data validators before writing output.
 3. Set **Settings → Environments → Production → Branch Tracking** to `main`. Keep `git.deploymentEnabled.main` set to `false` in `vercel.json` for the default workflow. Leave the project’s Ignored Build Step on **Automatic** to allow feature-branch deployments. Confirm **Settings → Git** lists the intended repository.
@@ -44,6 +46,8 @@ Keep Blob and Turnstile secrets out of GitHub Actions, Git, and every `VITE_` va
 Push a feature branch and open a PR. Use the Vercel Preview link on the PR to review that revision. For an external fork, Vercel may require maintainer authorization before creating the Preview. Check the Preview’s environment label and confirm that a POST to `/api/submissions` and any nested submission route returns 503 from the application when authenticated.
 
 With an unconnected Vercel project, a maintainer can run `vercel deploy` from a clean checkout of the reviewed feature-branch or PR SHA, using the linked project. The command creates a Preview with the Preview environment variables. Share the resulting URL with reviewers who have access to the project.
+
+If Vercel requires a Production deployment before it will accept the first Preview, stage the verified `main` commit with `vercel deploy --prod --skip-domain` using the production procedure below. The first build can stay staged while subsequent Preview builds are tested.
 
 Keep draft research exports outside the dashboard checkout’s public directories and Git history. Vercel builds Previews independently of GitHub Actions. The Vercel build runs the same static data validation, so a bundle rejected by that validator also fails the Preview build.
 
