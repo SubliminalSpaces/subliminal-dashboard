@@ -30,6 +30,8 @@ This repository is public, so the private organization repository restriction de
 
 ## Environment variables
 
+Vercel applies the response headers in `vercel.json` across the site. The Content Security Policy allows the same-origin MapLibre worker and published media, with Cloudflare Turnstile as the external script and frame origin. Inline styles support map positioning and chart rendering. Vercel’s HTTPS response includes a two-year HSTS policy for the serving hostname. After changing the policy, check the map, published media, and the Turnstile form in a Preview. [Vercel response headers](https://vercel.com/docs/headers/response-headers) · [Cloudflare Turnstile CSP](https://developers.cloudflare.com/turnstile/reference/content-security-policy/)
+
 Set these through **Vercel → Project Settings → Environment Variables** using the **Preview** and **Production** scopes individually. The form and API are disabled unless Production is explicitly enabled and configured.
 
 | Variable                  | Preview           | Production                                                                                                    |
