@@ -6,7 +6,7 @@ const minorClasses = ["minor", "service"];
 export const streetGlyphs = `${streetOrigin}/fonts/{fontstack}/{range}.pbf`;
 
 const lineLayers = [
-  ["reference-major-streets", majorClasses, 10.5, [0.6, 1.55]],
+  ["reference-major-streets", majorClasses, 10.5, [1.15, 3.4]],
   ["reference-local-streets", minorClasses, 13, [0.45, 1.1]],
 ];
 const labelLayers = [

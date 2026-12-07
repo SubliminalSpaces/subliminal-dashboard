@@ -424,31 +424,36 @@ export default function Explore({ theme }) {
               <option value="predictions">Model predictions</option>
             )}
           </select>
-          <button
-            type="button"
-            aria-pressed={reference}
-            disabled={!geography.value}
-            onClick={() => setReference((visible) => !visible)}
-          >
-            Streets &amp; boroughs
-          </button>
         </div>
         <Legend
           metric={metric}
           measure={measure}
           publication={publication.value}
         />
-        <div className="map-credit">
-          <Link to="/about">Map data: MTA · NYC DCP</Link>
-          {reference && (
-            <span>
-              <a href="https://openfreemap.org/">OpenFreeMap</a> ·{" "}
-              <a href="https://openmaptiles.org/">© OpenMapTiles</a> ·{" "}
-              <a href="https://www.openstreetmap.org/copyright">
-                Data from OpenStreetMap
-              </a>
-            </span>
-          )}
+        <div className="map-corner">
+          <button
+            type="button"
+            className="map-reference-toggle"
+            aria-label="Streets & boroughs"
+            aria-pressed={reference}
+            title="Streets & boroughs"
+            disabled={!geography.value}
+            onClick={() => setReference((visible) => !visible)}
+          >
+            <span className="map-reference-icon" aria-hidden="true" />
+          </button>
+          <div className="map-credit">
+            <Link to="/about">Map data: MTA · NYC DCP</Link>
+            {reference && (
+              <span>
+                <a href="https://openfreemap.org/">OpenFreeMap</a> ·{" "}
+                <a href="https://openmaptiles.org/">© OpenMapTiles</a> ·{" "}
+                <a href="https://www.openstreetmap.org/copyright">
+                  Data from OpenStreetMap
+                </a>
+              </span>
+            )}
+          </div>
         </div>
       </section>
       {selected && (
