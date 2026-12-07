@@ -1,17 +1,31 @@
 const streetOrigin = "https://tiles.openfreemap.org";
 const streetSource = "reference-streets";
-const majorClasses = ["motorway", "trunk", "primary", "secondary", "tertiary"];
-const minorClasses = ["minor", "service"];
+const highwayClasses = ["motorway", "trunk"];
+const arterialClasses = ["primary", "secondary"];
+const collectorClasses = ["tertiary"];
+const neighborhoodClasses = ["minor"];
+const serviceClasses = ["service"];
 
 export const streetGlyphs = `${streetOrigin}/fonts/{fontstack}/{range}.pbf`;
 
 const lineLayers = [
-  ["reference-major-streets", majorClasses, 10.5, [1.15, 3.4]],
-  ["reference-local-streets", minorClasses, 13, [0.45, 1.1]],
+  ["reference-service-roads", serviceClasses, 14, [0.35, 0.85]],
+  ["reference-neighborhood-streets", neighborhoodClasses, 13, [0.6, 1.35]],
+  ["reference-collectors", collectorClasses, 12, [0.85, 2.15]],
+  ["reference-arterials", arterialClasses, 11, [1.1, 3.25]],
+  ["reference-highways", highwayClasses, 10.5, [1.55, 4.7]],
 ];
 const labelLayers = [
-  ["reference-local-street-names", minorClasses, 15],
-  ["reference-major-street-names", majorClasses, 12],
+  [
+    "reference-local-street-names",
+    [...neighborhoodClasses, ...serviceClasses],
+    15,
+  ],
+  [
+    "reference-major-street-names",
+    [...highwayClasses, ...arterialClasses, ...collectorClasses],
+    12,
+  ],
 ];
 
 const streetFilter = (classes) => [
