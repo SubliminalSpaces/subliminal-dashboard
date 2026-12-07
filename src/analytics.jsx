@@ -49,7 +49,6 @@ async function loadAnalytics() {
       name: group.name.endsWith(suffix)
         ? group.name.slice(0, -suffix.length)
         : group.name,
-      selectedLabel: group.name,
       complexName: group.complexName,
       borough: boroughByGroup.get(group.groupId),
       line: group.lineGroup,

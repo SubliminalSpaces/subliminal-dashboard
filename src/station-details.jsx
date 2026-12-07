@@ -318,12 +318,9 @@ export default function StationDetails({
       {complexStations.length > 1 && (
         <div className="complex-stations">
           <StationPicker
-            items={stationOptions(
-              complexStations.filter(
-                ({ properties }) => properties.stationId !== station.stationId,
-              ),
-            )}
-            label={`Other stations in ${station.complexName} complex`}
+            items={stationOptions(complexStations)}
+            label={`Stations in ${station.complexName} complex`}
+            value={station.stationId}
             onSelect={onSelect}
           />
         </div>
