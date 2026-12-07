@@ -1,0 +1,101 @@
+{
+  "aggregation": {
+    "scoreScales": {
+      "comfort": "1-7; higher is more comfortable",
+      "phase1Stress": "0-1; higher is more proxy stress",
+      "safety": "1-7; higher is safer",
+      "satisfaction": "0-1; higher is more satisfied",
+      "sis": "unbounded; higher indicates more proxy stress or lower comfort/safety"
+    },
+    "sisMethod": "legacy-population-z",
+    "stationSisPopulation": [
+      "atlantic-dnr",
+      "canal-broadway-nq",
+      "canal-lex-6",
+      "dekalb-bqr",
+      "seventh-ebd",
+      "spring-ce"
+    ],
+    "stationWeighting": "pooled-exposures",
+    "stimulusSisPopulation": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      33
+    ]
+  },
+  "approvedAt": "2026-12-06T23:20:25.766Z",
+  "approvedModelVersion": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+  "artifacts": [
+    {
+      "path": "analytics/feature-importance.json",
+      "sha256": "591467c16a4603532dbdd0784b8f92b8b292a2ce1767a4a5e1ed3dd066fc06a9"
+    },
+    {
+      "path": "analytics/feelings.json",
+      "sha256": "012142e12566c1a3a60c828e1bf7d2e0f150a41ba022e0410a111462e345ad9e"
+    },
+    {
+      "path": "analytics/model-performance.json",
+      "sha256": "eb1f3fe81e6a64cf2ca8452e1a1acb37728889e7aa341c2df5cf88d3a8f408a1"
+    },
+    {
+      "path": "analytics/score-distributions.json",
+      "sha256": "a46697ae20ce8c7275491ec8ed17a9f537847d3237ab175abee770101bea8b61"
+    },
+    {
+      "path": "model-metadata.json",
+      "sha256": "d421df5dbc964c8384cadc7ea268aead75e4629835f284bbc69c219ee29ea194"
+    },
+    {
+      "path": "observed-scores.json",
+      "sha256": "c27e51b20393313c972ebec5c3b04b73ecc906f39f19e9b8030b58f5eafdb8cb"
+    },
+    {
+      "path": "predictions.json",
+      "sha256": "08103f106ba23bc062ba78ba1e6f0a749063804d826c6a5fb22f614fe2c2c8e4"
+    },
+    {
+      "path": "station-summaries.json",
+      "sha256": "e3e3068a2246ac969783f2225ca13a735bdbd38ebb1e28ef6a2bb9f10fb268ca"
+    },
+    {
+      "path": "stations.json",
+      "sha256": "032e96fa0dd7e0e4d65aa12cf7a4306951ca7e0e16ef559e7e46ad9f08560861"
+    },
+    {
+      "path": "stimuli.json",
+      "sha256": "52049e39a4f52babdd9b65db94a6408da6a4984e2570063420ef7a548ff200ef"
+    }
+  ],
+  "datasetVersion": "phase1-d5b0ec819c7c",
+  "generatedAt": "2026-12-06T23:20:14.882Z",
+  "nlpExtractorVersion": "phase1-lexicon-v1",
+  "phase": "Phase I reconstruction",
+  "privacy": {
+    "minParticipants": 3,
+    "minWordResponses": 3,
+    "wordPolicy": "phase1-taxonomy-keywords-only"
+  },
+  "publicationSchemaVersion": "2.0.0",
+  "publicationStatus": "approved",
+  "releaseId": "phase1-dashboard-v2",
+  "scoreAlgorithmVersion": "phase1-scoring-v1"
+}

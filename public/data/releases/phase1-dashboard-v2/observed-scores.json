@@ -1,0 +1,538 @@
+{
+  "schemaVersion": "2.0.0",
+  "scoreAlgorithmVersion": "phase1-scoring-v1",
+  "scores": [
+    {
+      "comfort": null,
+      "derivedParticipantCount": 1,
+      "derivedScoreCount": 1,
+      "exposureCount": 1,
+      "groupId": "dekalb-bqr",
+      "participantCount": 1,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 1
+    },
+    {
+      "comfort": 3.6666666666666665,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "dekalb-bqr",
+      "participantCount": 3,
+      "phase1Stress": 0.6789583333333334,
+      "safety": 4,
+      "satisfaction": 0.44111111111111123,
+      "sis": -0.8735275376965566,
+      "sisComponents": {
+        "comfort": 0.4920349794356014,
+        "safety": 0.6751020096669564,
+        "stress": 0.29360945140600136
+      },
+      "stimulusId": 2
+    },
+    {
+      "comfort": 5.25,
+      "derivedParticipantCount": 4,
+      "derivedScoreCount": 4,
+      "exposureCount": 4,
+      "groupId": "dekalb-bqr",
+      "participantCount": 4,
+      "phase1Stress": 0.5145937500000001,
+      "safety": 4.75,
+      "satisfaction": 0.6252083333333334,
+      "sis": -4.5208376778621036,
+      "sisComponents": {
+        "comfort": 2.329763914396333,
+        "safety": 1.4154534343929046,
+        "stress": -0.7756203290728658
+      },
+      "stimulusId": 3
+    },
+    {
+      "comfort": 2,
+      "derivedParticipantCount": 5,
+      "derivedScoreCount": 5,
+      "exposureCount": 5,
+      "groupId": "dekalb-bqr",
+      "participantCount": 5,
+      "phase1Stress": 0.9027499999999999,
+      "safety": 2.2,
+      "satisfaction": 0.15899999999999997,
+      "sis": 4.293584148820474,
+      "sisComponents": {
+        "comfort": -1.442416531049379,
+        "safety": -1.1017414096753189,
+        "stress": 1.7494262080957765
+      },
+      "stimulusId": 4
+    },
+    {
+      "comfort": 2.75,
+      "derivedParticipantCount": 4,
+      "derivedScoreCount": 4,
+      "exposureCount": 4,
+      "groupId": "dekalb-bqr",
+      "participantCount": 4,
+      "phase1Stress": 0.6882812500000001,
+      "safety": 2,
+      "satisfaction": 0.23729166666666668,
+      "sis": 2.225338996728877,
+      "sisComponents": {
+        "comfort": -0.5719133513311377,
+        "safety": -1.2991684562689052,
+        "stress": 0.35425718912883436
+      },
+      "stimulusId": 5
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 1,
+      "derivedScoreCount": 1,
+      "exposureCount": 1,
+      "groupId": "spring-ce",
+      "participantCount": 1,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 6
+    },
+    {
+      "comfort": 2.3333333333333335,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "spring-ce",
+      "participantCount": 3,
+      "phase1Stress": 0.5931944444444445,
+      "safety": 2.3333333333333335,
+      "satisfaction": 0.24222222222222223,
+      "sis": 1.7613450471448755,
+      "sisComponents": {
+        "comfort": -1.0555262289523828,
+        "safety": -0.9701233786129281,
+        "stress": -0.26430456042043543
+      },
+      "stimulusId": 7
+    },
+    {
+      "comfort": 2.6666666666666665,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "spring-ce",
+      "participantCount": 3,
+      "phase1Stress": 0.6085416666666666,
+      "safety": 3,
+      "satisfaction": 0.30611111111111117,
+      "sis": 0.8162018339574985,
+      "sisComponents": {
+        "comfort": -0.668635926855387,
+        "safety": -0.3120332233009744,
+        "stress": -0.1644673161988629
+      },
+      "stimulusId": 8
+    },
+    {
+      "comfort": 2.7142857142857144,
+      "derivedParticipantCount": 7,
+      "derivedScoreCount": 7,
+      "exposureCount": 7,
+      "groupId": "spring-ce",
+      "participantCount": 7,
+      "phase1Stress": 0.6084598214285714,
+      "safety": 2.5714285714285716,
+      "satisfaction": 0.29101190476190475,
+      "sis": 1.1834573255085474,
+      "sisComponents": {
+        "comfort": -0.613365883698673,
+        "safety": -0.7350911802872302,
+        "stress": -0.1649997384773558
+      },
+      "stimulusId": 9
+    },
+    {
+      "comfort": 3.75,
+      "derivedParticipantCount": 4,
+      "derivedScoreCount": 4,
+      "exposureCount": 4,
+      "groupId": "spring-ce",
+      "participantCount": 4,
+      "phase1Stress": 0.7697916666666667,
+      "safety": 3.75,
+      "satisfaction": 0.40249999999999997,
+      "sis": -0.13257437990272763,
+      "sisComponents": {
+        "comfort": 0.5887575549598506,
+        "safety": 0.42831820142497373,
+        "stress": 0.8845013764820967
+      },
+      "stimulusId": 10
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "atlantic-dnr",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 11
+    },
+    {
+      "comfort": 5,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "atlantic-dnr",
+      "participantCount": 3,
+      "phase1Stress": 0.39054166666666673,
+      "safety": 5.666666666666667,
+      "satisfaction": 0.7252777777777778,
+      "sis": -5.942531522151921,
+      "sisComponents": {
+        "comfort": 2.039596187823586,
+        "safety": 2.3203273979468415,
+        "stress": -1.5826079363814929
+      },
+      "stimulusId": 12
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "atlantic-dnr",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 13
+    },
+    {
+      "comfort": 3.8,
+      "derivedParticipantCount": 5,
+      "derivedScoreCount": 5,
+      "exposureCount": 5,
+      "groupId": "atlantic-dnr",
+      "participantCount": 5,
+      "phase1Stress": 0.9192083333333333,
+      "safety": 2.8,
+      "satisfaction": 0.3195,
+      "sis": 1.7191606577182577,
+      "sisComponents": {
+        "comfort": 0.6467911002743998,
+        "safety": -0.5094602698945607,
+        "stress": 1.8564914880980967
+      },
+      "stimulusId": 14
+    },
+    {
+      "comfort": 3.5,
+      "derivedParticipantCount": 6,
+      "derivedScoreCount": 6,
+      "exposureCount": 6,
+      "groupId": "atlantic-dnr",
+      "participantCount": 6,
+      "phase1Stress": 0.4920833333333334,
+      "safety": 3.8333333333333335,
+      "satisfaction": 0.4618055555555556,
+      "sis": -1.731225115694516,
+      "sisComponents": {
+        "comfort": 0.2985898283871035,
+        "safety": 0.510579470838968,
+        "stress": -0.9220558164684444
+      },
+      "stimulusId": 15
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "seventh-ebd",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 16
+    },
+    {
+      "comfort": 2,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "seventh-ebd",
+      "participantCount": 3,
+      "phase1Stress": 0.7450000000000001,
+      "safety": 1.3333333333333333,
+      "satisfaction": 0.14222222222222222,
+      "sis": 4.122900970754411,
+      "sisComponents": {
+        "comfort": -1.442416531049379,
+        "safety": -1.957258611580859,
+        "stress": 0.7232258281241721
+      },
+      "stimulusId": 17
+    },
+    {
+      "comfort": 2.6666666666666665,
+      "derivedParticipantCount": 6,
+      "derivedScoreCount": 6,
+      "exposureCount": 6,
+      "groupId": "seventh-ebd",
+      "participantCount": 6,
+      "phase1Stress": 0.7668750000000001,
+      "safety": 2.6666666666666665,
+      "satisfaction": 0.25805555555555554,
+      "sis": 2.175242010369974,
+      "sisComponents": {
+        "comfort": -0.668635926855387,
+        "safety": -0.6410783009569514,
+        "stress": 0.8655277825576355
+      },
+      "stimulusId": 18
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 1,
+      "derivedScoreCount": 1,
+      "exposureCount": 1,
+      "groupId": "seventh-ebd",
+      "participantCount": 1,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 19
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 1,
+      "derivedScoreCount": 1,
+      "exposureCount": 1,
+      "groupId": "seventh-ebd",
+      "participantCount": 1,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 20
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "canal-lex-6",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 21
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "canal-lex-6",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 22
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "canal-lex-6",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 23
+    },
+    {
+      "comfort": 2.6666666666666665,
+      "derivedParticipantCount": 6,
+      "derivedScoreCount": 6,
+      "exposureCount": 6,
+      "groupId": "canal-lex-6",
+      "participantCount": 6,
+      "phase1Stress": 0.8321875,
+      "safety": 2.8333333333333335,
+      "satisfaction": 0.2679166666666667,
+      "sis": 2.4355924497790395,
+      "sisComponents": {
+        "comfort": -0.668635926855387,
+        "safety": -0.47655576212896267,
+        "stress": 1.2904007607946901
+      },
+      "stimulusId": 24
+    },
+    {
+      "comfort": 2.3333333333333335,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "canal-lex-6",
+      "participantCount": 3,
+      "phase1Stress": 0.3613888888888889,
+      "safety": 2.6666666666666665,
+      "satisfaction": 0.325,
+      "sis": -0.07564899526951763,
+      "sisComponents": {
+        "comfort": -1.0555262289523828,
+        "safety": -0.6410783009569514,
+        "stress": -1.7722535251788518
+      },
+      "stimulusId": 25
+    },
+    {
+      "comfort": 3,
+      "derivedParticipantCount": 4,
+      "derivedScoreCount": 4,
+      "exposureCount": 4,
+      "groupId": "spring-ce",
+      "participantCount": 4,
+      "phase1Stress": 0.6409895833333333,
+      "safety": 3.25,
+      "satisfaction": 0.35812499999999997,
+      "sis": 0.3936089560281571,
+      "sisComponents": {
+        "comfort": -0.28174562475839066,
+        "safety": -0.06524941505899168,
+        "stress": 0.04661391621077476
+      },
+      "stimulusId": 26
+    },
+    {
+      "comfort": 3.5,
+      "derivedParticipantCount": 4,
+      "derivedScoreCount": 4,
+      "exposureCount": 4,
+      "groupId": "spring-ce",
+      "participantCount": 4,
+      "phase1Stress": 0.5653125,
+      "safety": 4,
+      "satisfaction": 0.4479166666666667,
+      "sis": -1.4193749213476243,
+      "sisComponents": {
+        "comfort": 0.2985898283871035,
+        "safety": 0.6751020096669564,
+        "stress": -0.4456830832935645
+      },
+      "stimulusId": 27
+    },
+    {
+      "comfort": 3,
+      "derivedParticipantCount": 5,
+      "derivedScoreCount": 5,
+      "exposureCount": 5,
+      "groupId": "canal-broadway-nq",
+      "participantCount": 5,
+      "phase1Stress": 0.6563749999999999,
+      "safety": 3.2,
+      "satisfaction": 0.3335,
+      "sis": 0.543051425628089,
+      "sisComponents": {
+        "comfort": -0.28174562475839066,
+        "safety": -0.11460617670738804,
+        "stress": 0.1466996241623103
+      },
+      "stimulusId": 28
+    },
+    {
+      "comfort": 4,
+      "derivedParticipantCount": 3,
+      "derivedScoreCount": 3,
+      "exposureCount": 3,
+      "groupId": "canal-broadway-nq",
+      "participantCount": 3,
+      "phase1Stress": 0.6845833333333333,
+      "safety": 4.333333333333333,
+      "satisfaction": 0.4905555555555556,
+      "sis": -1.5528709863094967,
+      "sisComponents": {
+        "comfort": 0.8789252815325977,
+        "safety": 1.004147087322933,
+        "stress": 0.3302013825460341
+      },
+      "stimulusId": 29
+    },
+    {
+      "comfort": 4,
+      "derivedParticipantCount": 5,
+      "derivedScoreCount": 5,
+      "exposureCount": 5,
+      "groupId": "atlantic-dnr",
+      "participantCount": 5,
+      "phase1Stress": 0.45649999999999996,
+      "safety": 4.2,
+      "satisfaction": 0.5213333333333334,
+      "sis": -2.904988000140019,
+      "sisComponents": {
+        "comfort": 0.8789252815325977,
+        "safety": 0.8725290562605428,
+        "stress": -1.1535336623468788
+      },
+      "stimulusId": 30
+    },
+    {
+      "comfort": null,
+      "derivedParticipantCount": 2,
+      "derivedScoreCount": 2,
+      "exposureCount": 2,
+      "groupId": "atlantic-dnr",
+      "participantCount": 2,
+      "phase1Stress": null,
+      "safety": null,
+      "satisfaction": null,
+      "sis": null,
+      "sisComponents": null,
+      "stimulusId": 31
+    },
+    {
+      "comfort": 3.5,
+      "derivedParticipantCount": 4,
+      "derivedScoreCount": 4,
+      "exposureCount": 4,
+      "groupId": "dekalb-bqr",
+      "participantCount": 4,
+      "phase1Stress": 0.4346875,
+      "safety": 4.25,
+      "satisfaction": 0.48458333333333337,
+      "sis": -2.5159046860637178,
+      "sisComponents": {
+        "comfort": 0.2985898283871035,
+        "safety": 0.9218858179089391,
+        "stress": -1.295429039767675
+      },
+      "stimulusId": 33
+    }
+  ]
+}
