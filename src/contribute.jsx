@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { filterStations, getStations } from "./data.js";
+import { getStations } from "./data.js";
+import StationPicker from "./station-picker.jsx";
 import { Page, useResource } from "./ui.jsx";
 
 const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY;
@@ -43,21 +44,9 @@ export default function Contribute() {
   const widgetId = useRef(null);
   const [token, setToken] = useState("");
   const [stationId, setStationId] = useState(parameters.get("station") ?? "");
-  const [query, setQuery] = useState("");
   const [message, setMessage] = useState(null);
   const [sending, setSending] = useState(false);
   const [received, setReceived] = useState(false);
-  const features = stations.value?.features ?? [];
-  const matching = filterStations(features, query, "", "").sort((a, b) =>
-    a.properties.name.localeCompare(b.properties.name, undefined, {
-      numeric: true,
-    }),
-  );
-  const current = features.find(
-    ({ properties }) => properties.stationId === stationId,
-  );
-  const candidates =
-    current && !matching.includes(current) ? [current, ...matching] : matching;
 
   useEffect(() => {
     if (!enabled || received) return;
@@ -182,35 +171,12 @@ export default function Contribute() {
             <form className="submission-form" onSubmit={submit}>
               <fieldset disabled={!enabled || sending}>
                 <legend>Photograph details</legend>
-                <label>
-                  Find your station
-                  <input
-                    type="search"
-                    value={query}
-                    onChange={(event) => setQuery(event.target.value)}
-                    placeholder="Filter stations"
-                  />
-                </label>
-                <label>
-                  Station
-                  <select
-                    required
-                    name="stationId"
-                    value={stationId}
-                    onChange={(event) => setStationId(event.target.value)}
-                  >
-                    <option value="">
-                      {stations.loading
-                        ? "Loading stations…"
-                        : "Choose a subway station"}
-                    </option>
-                    {candidates.map(({ properties: item }) => (
-                      <option key={item.stationId} value={item.stationId}>
-                        {item.name} · {item.services.join("/")} · {item.borough}
-                      </option>
-                    ))}
-                  </select>
-                </label>
+                <StationPicker
+                  stations={stations}
+                  stationId={stationId}
+                  onSelect={setStationId}
+                  disabled={!enabled || sending}
+                />
                 <label>
                   Photograph{" "}
                   <span className="form-help">JPG or PNG, up to 4 MiB</span>
