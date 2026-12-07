@@ -679,6 +679,11 @@ textarea {
   border: 1px solid var(--line);
   padding: 4px 6px;
   border-radius: 2px;
+  max-width: calc(100% - 20px);
+  text-align: right;
+}
+.map-credit span {
+  display: block;
 }
 .map-credit a {
   color: inherit;
@@ -692,6 +697,9 @@ textarea {
   text-shadow:
     1px 1px var(--map-background),
     -1px -1px var(--map-background);
+}
+.map-canvas:not(.has-reference) .borough-label {
+  visibility: hidden;
 }
 :root[data-theme="dark"] .borough-label {
   color: #c4c6a9;
@@ -1455,7 +1463,7 @@ th small {
   }
   .map-legend {
     left: 8px;
-    bottom: 29px;
+    bottom: 43px;
     min-width: 121px;
     padding: 8px;
     gap: 6px;

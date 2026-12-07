@@ -3,6 +3,11 @@ import { Map, Marker, Popup, setWorkerUrl } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { routes, satisfactionColors } from "./data.js";
+import {
+  colorMapReference,
+  showMapReference,
+  streetGlyphs,
+} from "./map-reference.js";
 
 setWorkerUrl(workerUrl);
 
@@ -14,6 +19,9 @@ const palette = {
     dots: "#f9f7ed",
     border: "#393e3b",
     routeHalo: "#fbf8ec",
+    boroughBorder: "#78877c",
+    street: "#b9b7aa",
+    streetLabel: "#63685f",
   },
   dark: {
     water: "#25343b",
@@ -22,6 +30,9 @@ const palette = {
     dots: "#343b38",
     border: "#eeeece",
     routeHalo: "#273532",
+    boroughBorder: "#94a496",
+    street: "#606c65",
+    streetLabel: "#aab3a9",
   },
 };
 const boroughLabels = [
@@ -67,6 +78,7 @@ export default function NetworkMap({
   selected,
   onSelect,
   theme,
+  reference,
 }) {
   const container = useRef(null);
   const mapRef = useRef(null);
@@ -99,6 +111,7 @@ export default function NetworkMap({
         touchPitch: false,
         style: {
           version: 8,
+          glyphs: streetGlyphs,
           sources: {
             land: { type: "geojson", data: geography.boroughs },
             service: { type: "geojson", data: geography.tracks },
@@ -125,6 +138,16 @@ export default function NetworkMap({
               type: "line",
               source: "land",
               paint: { "line-color": colors.shore, "line-width": 1 },
+            },
+            {
+              id: "borough-border",
+              type: "line",
+              source: "land",
+              layout: { visibility: "none" },
+              paint: {
+                "line-width": 1.2,
+                "line-dasharray": [3, 2],
+              },
             },
             {
               id: "service-halo",
@@ -297,6 +320,13 @@ export default function NetworkMap({
   useEffect(() => {
     if (!loaded) return;
     const map = mapRef.current;
+    showMapReference(map, reference);
+    colorMapReference(map, palette[theme]);
+  }, [loaded, reference, theme]);
+
+  useEffect(() => {
+    if (!loaded) return;
+    const map = mapRef.current;
     const colors = palette[theme];
     map.setPaintProperty("water", "background-color", colors.water);
     map.setPaintProperty("land", "fill-color", colors.land);
@@ -393,7 +423,10 @@ export default function NetworkMap({
 
   return (
     <>
-      <div className="map-canvas" ref={container} />
+      <div
+        className={reference ? "map-canvas has-reference" : "map-canvas"}
+        ref={container}
+      />
       {failed && (
         <div className="map-message" role="status">
           <strong>Map rendering is unavailable.</strong>
