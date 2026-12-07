@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { getStations } from "./data.js";
+import { getStations, stationOptions } from "./data.js";
 import StationPicker from "./station-picker.jsx";
 import { Page, useResource } from "./ui.jsx";
 
@@ -38,6 +38,10 @@ async function getSubmissionStatus() {
 export default function Contribute() {
   const [parameters] = useSearchParams();
   const stations = useResource(getStations);
+  const options = useMemo(
+    () => stationOptions(stations.value?.features),
+    [stations.value],
+  );
   const status = useResource(getSubmissionStatus);
   const enabled = Boolean(status.value?.enabled && siteKey);
   const widget = useRef(null);
@@ -172,9 +176,13 @@ export default function Contribute() {
               <fieldset disabled={!enabled || sending}>
                 <legend>Photograph details</legend>
                 <StationPicker
-                  stations={stations}
-                  stationId={stationId}
+                  items={options}
+                  value={stationId}
                   onSelect={setStationId}
+                  loading={stations.loading}
+                  error={stations.error}
+                  name="stationId"
+                  required
                   disabled={!enabled || sending}
                 />
                 <label>

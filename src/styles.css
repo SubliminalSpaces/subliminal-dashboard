@@ -765,30 +765,8 @@ dd {
 .station-metadata dd {
   font-size: 12px;
 }
-.complex-details {
+.complex-stations {
   padding-block: 6px 13px;
-  font-size: 12px;
-}
-.complex-details summary {
-  cursor: pointer;
-  font-weight: 600;
-}
-.complex-details ul {
-  list-style: none;
-  padding: 0;
-  margin: 9px 0 0;
-}
-.complex-details button {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 7px;
-  width: 100%;
-  padding: 7px 5px;
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-  text-align: left;
 }
 .station-contribute {
   display: block;
@@ -1017,13 +995,14 @@ dd {
 }
 .compare-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-block: 13px;
 }
 .compare-grid label,
 .analysis-section > label,
-.submission-form label {
+.submission-form label,
+.station-picker label {
   display: grid;
   gap: 6px;
   min-width: 0;
@@ -1208,6 +1187,9 @@ th small {
   background: var(--surface);
   border: 1px solid var(--line);
   box-shadow: 0 6px 16px #0002;
+}
+.complex-stations .station-picker-popup {
+  position: static;
 }
 .station-picker-popup ul {
   list-style: none;
@@ -1455,6 +1437,9 @@ th small {
   }
   .compare-grid {
     gap: 8px;
+  }
+  .station-comparisons {
+    grid-template-columns: minmax(0, 1fr);
   }
   .contribute-guidance {
     order: -1;

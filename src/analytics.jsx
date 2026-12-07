@@ -1,7 +1,14 @@
 import { useCallback, useState } from "react";
 import { Link } from "react-router-dom";
-import { getPublication, getStations, matchResearch, score } from "./data.js";
+import {
+  getPublication,
+  getStations,
+  matchResearch,
+  routes,
+  score,
+} from "./data.js";
 import { Feelings, metricLabels, ScoreGrid } from "./findings.jsx";
+import StationPicker from "./station-picker.jsx";
 import { Empty, Page, useResource } from "./ui.jsx";
 
 async function loadAnalytics() {
@@ -26,6 +33,34 @@ async function loadAnalytics() {
     publication.json("predictions.json"),
     publication.json("observed-scores.json"),
   ]);
+  const { mapped, unresolved } = matchResearch(
+    publication.groups,
+    stations.features,
+  );
+  const boroughByGroup = new Map();
+  for (const { properties } of stations.features) {
+    for (const group of mapped.get(properties.stationId) ?? [])
+      boroughByGroup.set(group.groupId, properties.borough);
+  }
+  const groupOptions = publication.groups.map((group) => {
+    const suffix = ` — ${group.lineGroup}`;
+    return {
+      id: group.groupId,
+      name: group.name.endsWith(suffix)
+        ? group.name.slice(0, -suffix.length)
+        : group.name,
+      selectedLabel: group.name,
+      complexName: group.complexName,
+      borough: boroughByGroup.get(group.groupId),
+      line: group.lineGroup,
+      services: group.lineGroup
+        .split(/[\s/]+/)
+        .filter((service) => Object.hasOwn(routes, service)),
+    };
+  });
+  const summarizedGroups = new Set(
+    publication.summaries.map(({ groupId }) => groupId),
+  );
   return {
     publication,
     feelings,
@@ -35,7 +70,11 @@ async function loadAnalytics() {
     models,
     predictions,
     scores,
-    unresolved: matchResearch(publication.groups, stations.features).unresolved,
+    groupOptions,
+    comparisonOptions: groupOptions.filter(({ id }) =>
+      summarizedGroups.has(id),
+    ),
+    unresolved,
   };
 }
 
@@ -72,13 +111,13 @@ function Satisfaction({ data }) {
   );
 }
 
-function Comparisons({ summaries }) {
+function Comparisons({ summaries, options }) {
   const [first, setFirst] = useState(summaries[0]?.groupId ?? "");
   const [second, setSecond] = useState(summaries[1]?.groupId ?? "");
   if (!summaries.length)
     return <Empty title="No released station-group scores" />;
   return (
-    <div className="compare-grid">
+    <div className="compare-grid station-comparisons">
       {[
         [first, setFirst, "First group"],
         [second, setSecond, "Second group"],
@@ -86,17 +125,13 @@ function Comparisons({ summaries }) {
         const current = summaries.find((row) => row.groupId === id);
         return (
           <div key={label}>
-            <label>
-              {label}
-              <select value={id} onChange={(event) => set(event.target.value)}>
-                <option value="">Select a group</option>
-                {summaries.map((row) => (
-                  <option key={row.groupId} value={row.groupId}>
-                    {row.name}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <StationPicker
+              items={options}
+              label={label}
+              value={id}
+              onSelect={set}
+              clearLabel="Clear selection"
+            />
             <ScoreGrid
               row={current}
               keys={["comfort", "safety", "satisfaction"]}
@@ -280,23 +315,19 @@ export default function Analytics() {
               Comfort and perceived safety use 1–7 scales. Satisfaction uses its
               own 0–1 scale.
             </p>
-            <Comparisons summaries={data.publication.summaries} />
+            <Comparisons
+              summaries={data.publication.summaries}
+              options={data.comparisonOptions}
+            />
           </section>
           <section className="analysis-section">
             <h2>Feelings and environment</h2>
-            <label>
-              Station group
-              <select
-                value={group?.groupId ?? ""}
-                onChange={(event) => setFeelingsGroup(event.target.value)}
-              >
-                {data.publication.groups.map((item) => (
-                  <option key={item.groupId} value={item.groupId}>
-                    {item.name}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <StationPicker
+              items={data.groupOptions}
+              label="Station group"
+              value={group?.groupId ?? ""}
+              onSelect={setFeelingsGroup}
+            />
             <Feelings
               entry={data.feelings.stationGroups.find(
                 ({ groupId }) => groupId === group?.groupId,

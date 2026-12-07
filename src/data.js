@@ -240,17 +240,38 @@ export function matchResearch(groups, stations) {
 }
 
 export function filterStations(features, query, borough, service) {
-  const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
+  const matches = stationSearch(query);
   return features.filter(
     ({ properties: p }) =>
       (!borough || p.borough === borough) &&
       (!service || p.services.includes(service)) &&
-      terms.every((term) =>
-        normalizeSearch(
-          `${p.name} ${p.complexName} ${p.borough} ${p.line} ${p.stationId} ${p.gtfsId}`,
-        ).includes(term),
-      ),
+      matches(p),
   );
+}
+
+export function stationSearch(query) {
+  const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
+  return (station) => {
+    if (!terms.length) return true;
+    const text = normalizeSearch(
+      [
+        station.name,
+        station.complexName,
+        station.borough,
+        station.line,
+        station.stationId,
+        station.gtfsId,
+      ].join(" "),
+    );
+    return terms.every((term) => text.includes(term));
+  };
+}
+
+export function stationOptions(features = []) {
+  return features.map(({ properties }) => ({
+    ...properties,
+    id: properties.stationId,
+  }));
 }
 
 function normalizeSearch(value) {

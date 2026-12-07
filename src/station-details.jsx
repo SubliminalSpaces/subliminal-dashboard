@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { coverageStatus, score } from "./data.js";
+import { coverageStatus, score, stationOptions } from "./data.js";
 import { Feelings, metricLabels, ScoreGrid } from "./findings.jsx";
+import StationPicker from "./station-picker.jsx";
 import { Empty, RouteBadges, useResource } from "./ui.jsx";
 
 const warnings = {
@@ -267,7 +268,11 @@ export default function StationDetails({
       className="station-panel"
       aria-labelledby="station-title"
       onKeyDown={(event) => {
-        if (event.key === "Escape" && !event.target.closest("dialog"))
+        if (
+          event.key === "Escape" &&
+          !event.defaultPrevented &&
+          !event.target.closest("dialog")
+        )
           onClose();
       }}
     >
@@ -311,28 +316,17 @@ export default function StationDetails({
         </div>
       </dl>
       {complexStations.length > 1 && (
-        <details className="complex-details">
-          <summary>Stations in {station.complexName} complex</summary>
-          <ul>
-            {complexStations
-              .filter(
+        <div className="complex-stations">
+          <StationPicker
+            items={stationOptions(
+              complexStations.filter(
                 ({ properties }) => properties.stationId !== station.stationId,
-              )
-              .map(({ properties }) => (
-                <li key={properties.stationId}>
-                  <button
-                    type="button"
-                    onClick={(event) =>
-                      onSelect(properties.stationId, event.currentTarget)
-                    }
-                  >
-                    <span>{properties.line}</span>
-                    <RouteBadges services={properties.services} />
-                  </button>
-                </li>
-              ))}
-          </ul>
-        </details>
+              ),
+            )}
+            label={`Other stations in ${station.complexName} complex`}
+            onSelect={onSelect}
+          />
+        </div>
       )}
       {publication.loading ? (
         <p role="status">Checking research release…</p>

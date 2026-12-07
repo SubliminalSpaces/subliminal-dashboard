@@ -1,12 +1,18 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import { filterStations } from "./data.js";
+import { stationSearch } from "./data.js";
 import { RouteBadges } from "./ui.jsx";
 
 export default function StationPicker({
-  stations,
-  stationId,
+  items,
+  label = "Station",
+  value: selectedValue,
   onSelect,
   disabled,
+  loading,
+  error,
+  name,
+  required,
+  clearLabel,
 }) {
   const id = useId();
   const listId = `${id}-options`;
@@ -14,33 +20,33 @@ export default function StationPicker({
   const [query, setQuery] = useState(null);
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
-  const features = useMemo(
+  const sorted = useMemo(
     () =>
-      [...(stations.value?.features ?? [])].sort((a, b) =>
-        a.properties.name.localeCompare(b.properties.name, undefined, {
-          numeric: true,
-        }),
+      [...items].sort((a, b) =>
+        a.name.localeCompare(b.name, undefined, { numeric: true }),
       ),
-    [stations.value],
+    [items],
   );
-  const options = useMemo(
-    () => filterStations(features, query ?? "", "", ""),
-    [features, query],
-  );
-  const selected = features.find(
-    ({ properties }) => properties.stationId === stationId,
-  )?.properties;
-  const value = query ?? selected?.name ?? "";
-  const selectedId = query === null ? (selected?.stationId ?? "") : "";
+  const options = useMemo(() => {
+    const filtered = sorted.filter(stationSearch(query ?? ""));
+    return clearLabel && !query?.trim()
+      ? [{ id: "", name: clearLabel }, ...filtered]
+      : filtered;
+  }, [sorted, query, clearLabel]);
+  const selected = items.find(({ id }) => id === selectedValue);
+  const value = query ?? selected?.selectedLabel ?? selected?.name ?? "";
+  const selectedId = query === null ? (selected?.id ?? "") : "";
   const expanded = open && !disabled;
-  const active = expanded ? options[activeIndex]?.properties : undefined;
-  const activeId = active && `${listId}-${active.stationId}`;
+  const active = expanded ? options[activeIndex] : undefined;
+  const activeId = active && `${listId}-${active.id}`;
 
   useEffect(() => {
     input.current.setCustomValidity(
-      value && !selectedId ? "Choose a station from the results." : "",
+      required && value && !selectedId
+        ? "Choose a station from the results."
+        : "",
     );
-  }, [value, selectedId]);
+  }, [value, selectedId, required]);
 
   useEffect(() => {
     if (activeId)
@@ -55,7 +61,7 @@ export default function StationPicker({
   }
 
   function choose(station) {
-    onSelect(station.stationId);
+    onSelect(station.id, input.current);
     setQuery(null);
     close();
   }
@@ -90,7 +96,7 @@ export default function StationPicker({
 
   return (
     <div className="station-picker">
-      <label htmlFor={id}>Station</label>
+      <label htmlFor={id}>{label}</label>
       <input
         ref={input}
         id={id}
@@ -102,16 +108,20 @@ export default function StationPicker({
         aria-activedescendant={activeId}
         autoComplete="off"
         placeholder={
-          stations.loading
-            ? "Loading stations…"
-            : "Search by station name or borough"
+          loading ? "Loading stations…" : "Search by station name or borough"
         }
-        required
+        required={required}
         disabled={disabled}
         value={value}
-        onFocus={() => setOpen(true)}
+        onFocus={(event) => {
+          if (query === null) event.currentTarget.select();
+          setOpen(true);
+        }}
         onClick={() => setOpen(true)}
-        onBlur={close}
+        onBlur={() => {
+          if (!required) setQuery(null);
+          close();
+        }}
         onChange={(event) => {
           setQuery(event.target.value);
           setOpen(true);
@@ -119,33 +129,35 @@ export default function StationPicker({
         }}
         onKeyDown={handleKeyDown}
       />
-      <input type="hidden" name="stationId" value={selectedId} />
+      {name && <input type="hidden" name={name} value={selectedId} />}
       <div className="station-picker-popup" hidden={!expanded}>
         <ul id={listId} role="listbox" aria-label="Subway stations">
           {expanded &&
-            options.map(({ properties: station }, index) => (
+            options.map((station, index) => (
               <li
-                key={station.stationId}
-                id={`${listId}-${station.stationId}`}
+                key={station.id}
+                id={`${listId}-${station.id}`}
                 role="option"
-                aria-selected={station.stationId === selectedId}
+                aria-selected={query === null && station.id === selectedId}
                 className={index === activeIndex ? "active" : undefined}
                 onMouseDown={(event) => event.preventDefault()}
                 onClick={() => choose(station)}
               >
                 <span className="station-picker-location">
                   <strong>{station.name}</strong>
-                  <span>{station.borough}</span>
+                  {station.borough && <span>{station.borough}</span>}
                 </span>
-                <RouteBadges services={station.services} />
+                {station.services?.length > 0 && (
+                  <RouteBadges services={station.services} />
+                )}
               </li>
             ))}
         </ul>
         {expanded && !options.length && (
           <p role="status">
-            {stations.error
+            {error
               ? "The station list is unavailable."
-              : stations.loading
+              : loading
                 ? "Loading stations…"
                 : "No matching stations."}
           </p>
