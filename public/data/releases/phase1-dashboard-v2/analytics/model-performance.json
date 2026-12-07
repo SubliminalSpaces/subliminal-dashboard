@@ -1,0 +1,113 @@
+{
+  "metrics": [
+    {
+      "metric": "bias",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "split": "cross_validation",
+      "value": -5.551115123125783e-18
+    },
+    {
+      "metric": "mae",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "split": "cross_validation",
+      "value": 0.12856373015873016
+    },
+    {
+      "metric": "rmse",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "split": "cross_validation",
+      "value": 0.17562070608723984
+    },
+    {
+      "metric": "bias",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "split": "training",
+      "value": -4.773959005888173e-17
+    },
+    {
+      "metric": "mae",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "split": "training",
+      "value": 0.12040427936507936
+    },
+    {
+      "metric": "rmse",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "split": "training",
+      "value": 0.1639445241985881
+    },
+    {
+      "metric": "bias",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "split": "cross_validation",
+      "value": -1.7763568394002506e-16
+    },
+    {
+      "metric": "mae",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "split": "cross_validation",
+      "value": 0.9082857142857139
+    },
+    {
+      "metric": "rmse",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "split": "cross_validation",
+      "value": 1.1616664446266096
+    },
+    {
+      "metric": "bias",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "split": "training",
+      "value": -3.1974423109204507e-16
+    },
+    {
+      "metric": "mae",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "split": "training",
+      "value": 0.8296380952380954
+    },
+    {
+      "metric": "rmse",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "split": "training",
+      "value": 1.0725651114815116
+    },
+    {
+      "metric": "bias",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "split": "cross_validation",
+      "value": -8.881784197001253e-17
+    },
+    {
+      "metric": "mae",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "split": "cross_validation",
+      "value": 0.8398285714285714
+    },
+    {
+      "metric": "rmse",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "split": "cross_validation",
+      "value": 1.057403528565241
+    },
+    {
+      "metric": "bias",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "split": "training",
+      "value": 1.2434497875801754e-16
+    },
+    {
+      "metric": "mae",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "split": "training",
+      "value": 0.813097142857143
+    },
+    {
+      "metric": "rmse",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "split": "training",
+      "value": 1.0030788612138424
+    }
+  ],
+  "schemaVersion": "2.0.0"
+}

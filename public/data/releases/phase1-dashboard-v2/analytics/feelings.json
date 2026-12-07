@@ -1,0 +1,754 @@
+{
+  "nlpExtractorVersion": "phase1-lexicon-v1",
+  "schemaVersion": "2.0.0",
+  "stationGroups": [
+    {
+      "arousal": 0.6095666666666668,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "joy",
+          "label": "Joy",
+          "mentioningResponseCount": 5,
+          "percentOfValidResponses": 20,
+          "totalMatches": 5
+        },
+        {
+          "id": "neutral",
+          "label": "Neutral",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 12,
+          "totalMatches": 4
+        },
+        {
+          "id": "anxiety",
+          "label": "Anxiety",
+          "mentioningResponseCount": 7,
+          "percentOfValidResponses": 28,
+          "totalMatches": 9
+        },
+        {
+          "id": "fear",
+          "label": "Fear",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 16,
+          "totalMatches": 4
+        },
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 6,
+          "percentOfValidResponses": 24,
+          "totalMatches": 7
+        }
+      ],
+      "exposureCount": 25,
+      "groupId": "atlantic-dnr",
+      "nlpParticipantCount": 14,
+      "nlpResponseCount": 25,
+      "suppressed": false,
+      "topics": [
+        {
+          "id": "cleanliness_decay",
+          "label": "Cleanliness / Decay",
+          "mentioningResponseCount": 5,
+          "percentOfValidResponses": 20,
+          "totalMatches": 7
+        },
+        {
+          "id": "noise_sound",
+          "label": "Noise / Sound",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 12,
+          "totalMatches": 3
+        },
+        {
+          "id": "safety_security",
+          "label": "Safety / Security",
+          "mentioningResponseCount": 5,
+          "percentOfValidResponses": 20,
+          "totalMatches": 6
+        }
+      ],
+      "valence": -0.19099999999999995,
+      "words": [
+        {
+          "occurrences": 4,
+          "responseCount": 4,
+          "word": "anxious"
+        },
+        {
+          "occurrences": 3,
+          "responseCount": 3,
+          "word": "ready"
+        }
+      ]
+    },
+    {
+      "arousal": 0.5968749999999999,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 8,
+      "groupId": "canal-broadway-nq",
+      "nlpParticipantCount": 7,
+      "nlpResponseCount": 8,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.40937500000000004,
+      "words": []
+    },
+    {
+      "arousal": 0.7505555555555555,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "fear",
+          "label": "Fear",
+          "mentioningResponseCount": 7,
+          "percentOfValidResponses": 46.666666666666664,
+          "totalMatches": 7
+        },
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 26.666666666666668,
+          "totalMatches": 5
+        }
+      ],
+      "exposureCount": 15,
+      "groupId": "canal-lex-6",
+      "nlpParticipantCount": 12,
+      "nlpResponseCount": 15,
+      "suppressed": false,
+      "topics": [
+        {
+          "id": "cleanliness_decay",
+          "label": "Cleanliness / Decay",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 26.666666666666668,
+          "totalMatches": 6
+        }
+      ],
+      "valence": -0.5541666666666667,
+      "words": [
+        {
+          "occurrences": 3,
+          "responseCount": 3,
+          "word": "scared"
+        }
+      ]
+    },
+    {
+      "arousal": 0.5715476190476191,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "anxiety",
+          "label": "Anxiety",
+          "mentioningResponseCount": 6,
+          "percentOfValidResponses": 28.571428571428573,
+          "totalMatches": 7
+        },
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 6,
+          "percentOfValidResponses": 28.571428571428573,
+          "totalMatches": 6
+        }
+      ],
+      "exposureCount": 21,
+      "groupId": "dekalb-bqr",
+      "nlpParticipantCount": 14,
+      "nlpResponseCount": 21,
+      "suppressed": false,
+      "topics": [
+        {
+          "id": "cleanliness_decay",
+          "label": "Cleanliness / Decay",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 19.047619047619047,
+          "totalMatches": 4
+        }
+      ],
+      "valence": -0.32142857142857145,
+      "words": []
+    },
+    {
+      "arousal": 0.7246794871794873,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "fear",
+          "label": "Fear",
+          "mentioningResponseCount": 6,
+          "percentOfValidResponses": 46.15384615384615,
+          "totalMatches": 7
+        },
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 6,
+          "percentOfValidResponses": 46.15384615384615,
+          "totalMatches": 8
+        }
+      ],
+      "exposureCount": 13,
+      "groupId": "seventh-ebd",
+      "nlpParticipantCount": 11,
+      "nlpResponseCount": 13,
+      "suppressed": false,
+      "topics": [
+        {
+          "id": "cleanliness_decay",
+          "label": "Cleanliness / Decay",
+          "mentioningResponseCount": 5,
+          "percentOfValidResponses": 38.46153846153846,
+          "totalMatches": 8
+        },
+        {
+          "id": "safety_security",
+          "label": "Safety / Security",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 23.076923076923077,
+          "totalMatches": 3
+        }
+      ],
+      "valence": -0.6371794871794874,
+      "words": [
+        {
+          "occurrences": 3,
+          "responseCount": 3,
+          "word": "dirty"
+        },
+        {
+          "occurrences": 3,
+          "responseCount": 3,
+          "word": "unsafe"
+        }
+      ]
+    },
+    {
+      "arousal": 0.5439503205128203,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "calm",
+          "label": "Calm",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 11.538461538461538,
+          "totalMatches": 3
+        },
+        {
+          "id": "fear",
+          "label": "Fear",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 15.384615384615385,
+          "totalMatches": 4
+        },
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 15.384615384615385,
+          "totalMatches": 4
+        }
+      ],
+      "exposureCount": 26,
+      "groupId": "spring-ce",
+      "nlpParticipantCount": 15,
+      "nlpResponseCount": 26,
+      "suppressed": false,
+      "topics": [
+        {
+          "id": "cleanliness_decay",
+          "label": "Cleanliness / Decay",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 15.384615384615385,
+          "totalMatches": 4
+        },
+        {
+          "id": "safety_security",
+          "label": "Safety / Security",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 11.538461538461538,
+          "totalMatches": 3
+        }
+      ],
+      "valence": -0.32708333333333334,
+      "words": []
+    }
+  ],
+  "stimuli": [
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 1,
+      "nlpParticipantCount": 1,
+      "nlpResponseCount": 1,
+      "stimulusId": 1,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.6708333333333334,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 2,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.3666666666666667,
+      "words": []
+    },
+    {
+      "arousal": 0.46625,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 4,
+      "nlpParticipantCount": 4,
+      "nlpResponseCount": 4,
+      "stimulusId": 3,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.08125000000000002,
+      "words": []
+    },
+    {
+      "arousal": 0.8366666666666667,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 4,
+          "percentOfValidResponses": 80,
+          "totalMatches": 4
+        }
+      ],
+      "exposureCount": 5,
+      "nlpParticipantCount": 5,
+      "nlpResponseCount": 5,
+      "stimulusId": 4,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.8766666666666667,
+      "words": []
+    },
+    {
+      "arousal": 0.6104166666666667,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 4,
+      "nlpParticipantCount": 4,
+      "nlpResponseCount": 4,
+      "stimulusId": 5,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.4604166666666667,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 1,
+      "nlpParticipantCount": 1,
+      "nlpResponseCount": 1,
+      "stimulusId": 6,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.4361111111111111,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 7,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.35555555555555557,
+      "words": []
+    },
+    {
+      "arousal": 0.45416666666666666,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 8,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.3833333333333333,
+      "words": []
+    },
+    {
+      "arousal": 0.5495535714285714,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 7,
+      "nlpParticipantCount": 7,
+      "nlpResponseCount": 7,
+      "stimulusId": 9,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.28035714285714286,
+      "words": []
+    },
+    {
+      "arousal": 0.675,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 4,
+      "nlpParticipantCount": 4,
+      "nlpResponseCount": 4,
+      "stimulusId": 10,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.6416666666666666,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 11,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.6283333333333333,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 12,
+      "suppressed": false,
+      "topics": [],
+      "valence": 0.4749999999999999,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 13,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.8883333333333333,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "anxiety",
+          "label": "Anxiety",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 60,
+          "totalMatches": 4
+        }
+      ],
+      "exposureCount": 5,
+      "nlpParticipantCount": 5,
+      "nlpResponseCount": 5,
+      "stimulusId": 14,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.8716666666666667,
+      "words": []
+    },
+    {
+      "arousal": 0.5354166666666667,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 6,
+      "nlpParticipantCount": 6,
+      "nlpResponseCount": 6,
+      "stimulusId": 15,
+      "suppressed": false,
+      "topics": [],
+      "valence": 0.062499999999999965,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 16,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.7666666666666666,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 17,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.46666666666666673,
+      "words": []
+    },
+    {
+      "arousal": 0.6666666666666666,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "disgust",
+          "label": "Disgust",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 50,
+          "totalMatches": 4
+        }
+      ],
+      "exposureCount": 6,
+      "nlpParticipantCount": 6,
+      "nlpResponseCount": 6,
+      "stimulusId": 18,
+      "suppressed": false,
+      "topics": [
+        {
+          "id": "cleanliness_decay",
+          "label": "Cleanliness / Decay",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 50,
+          "totalMatches": 4
+        }
+      ],
+      "valence": -0.6416666666666666,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 1,
+      "nlpParticipantCount": 1,
+      "nlpResponseCount": 1,
+      "stimulusId": 19,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 1,
+      "nlpParticipantCount": 1,
+      "nlpResponseCount": 1,
+      "stimulusId": 20,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 21,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 22,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 23,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.8416666666666667,
+      "coverage": 1,
+      "emotions": [
+        {
+          "id": "fear",
+          "label": "Fear",
+          "mentioningResponseCount": 3,
+          "percentOfValidResponses": 50,
+          "totalMatches": 3
+        }
+      ],
+      "exposureCount": 6,
+      "nlpParticipantCount": 6,
+      "nlpResponseCount": 6,
+      "stimulusId": 24,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.6541666666666667,
+      "words": []
+    },
+    {
+      "arousal": 0.3361111111111111,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 25,
+      "suppressed": false,
+      "topics": [],
+      "valence": 0.25,
+      "words": []
+    },
+    {
+      "arousal": 0.6687500000000001,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 4,
+      "nlpParticipantCount": 4,
+      "nlpResponseCount": 4,
+      "stimulusId": 26,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.2520833333333333,
+      "words": []
+    },
+    {
+      "arousal": 0.5125,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 4,
+      "nlpParticipantCount": 4,
+      "nlpResponseCount": 4,
+      "stimulusId": 27,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.1875,
+      "words": []
+    },
+    {
+      "arousal": 0.5149999999999999,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 5,
+      "nlpParticipantCount": 5,
+      "nlpResponseCount": 5,
+      "stimulusId": 28,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.465,
+      "words": []
+    },
+    {
+      "arousal": 0.7333333333333334,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 3,
+      "nlpParticipantCount": 3,
+      "nlpResponseCount": 3,
+      "stimulusId": 29,
+      "suppressed": false,
+      "topics": [],
+      "valence": -0.31666666666666665,
+      "words": []
+    },
+    {
+      "arousal": 0.45,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 5,
+      "nlpParticipantCount": 5,
+      "nlpResponseCount": 5,
+      "stimulusId": 30,
+      "suppressed": false,
+      "topics": [],
+      "valence": 0.07999999999999996,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 2,
+      "nlpParticipantCount": 2,
+      "nlpResponseCount": 2,
+      "stimulusId": 31,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": null,
+      "coverage": null,
+      "emotions": [],
+      "exposureCount": 0,
+      "nlpParticipantCount": 0,
+      "nlpResponseCount": 0,
+      "stimulusId": 32,
+      "suppressed": true,
+      "topics": [],
+      "valence": null,
+      "words": []
+    },
+    {
+      "arousal": 0.325,
+      "coverage": 1,
+      "emotions": [],
+      "exposureCount": 4,
+      "nlpParticipantCount": 4,
+      "nlpResponseCount": 4,
+      "stimulusId": 33,
+      "suppressed": false,
+      "topics": [],
+      "valence": 0.012499999999999983,
+      "words": []
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "2.0.0",
+  "summaries": [
+    {
+      "comfort": 3.72,
+      "complexId": "atlantic-barclays",
+      "coverage": 1,
+      "derivedParticipantCount": 14,
+      "derivedScoreCount": 25,
+      "exposureCount": 25,
+      "groupId": "atlantic-dnr",
+      "hasApprovedPredictions": true,
+      "lineGroup": "D/N/R",
+      "name": "Atlantic Av-Barclays Ctr — D/N/R",
+      "observedStimulusCount": 7,
+      "participantCount": 14,
+      "phase1Stress": 0.6004233333333332,
+      "registeredStimulusCount": 7,
+      "safety": 3.76,
+      "satisfaction": 0.44623333333333337,
+      "scoreAlgorithmVersion": "phase1-scoring-v1",
+      "sis": -3.6904893571042585,
+      "sisComponents": {
+        "comfort": 1.4683371315604896,
+        "safety": 1.139132890554514,
+        "stress": -1.083019334989255
+      },
+      "verifiedMediaCount": 5,
+      "warnings": [
+        "INCOMPLETE_VERIFIED_MEDIA"
+      ]
+    },
+    {
+      "comfort": 3.375,
+      "complexId": "canal-st",
+      "coverage": 1,
+      "derivedParticipantCount": 7,
+      "derivedScoreCount": 8,
+      "exposureCount": 8,
+      "groupId": "canal-broadway-nq",
+      "hasApprovedPredictions": false,
+      "lineGroup": "N/Q",
+      "name": "Canal St — N/Q",
+      "observedStimulusCount": 2,
+      "participantCount": 7,
+      "phase1Stress": 0.6669531249999999,
+      "registeredStimulusCount": 2,
+      "safety": 3.625,
+      "satisfaction": 0.3923958333333333,
+      "scoreAlgorithmVersion": "phase1-scoring-v1",
+      "sis": -1.6210999918179865,
+      "sisComponents": {
+        "comfort": 0.5693669017008995,
+        "safety": 0.8894275984048083,
+        "stress": -0.1623054917122787
+      },
+      "verifiedMediaCount": 0,
+      "warnings": [
+        "INCOMPLETE_VERIFIED_MEDIA"
+      ]
+    },
+    {
+      "comfort": 2.8,
+      "complexId": "canal-st",
+      "coverage": 1,
+      "derivedParticipantCount": 12,
+      "derivedScoreCount": 15,
+      "exposureCount": 15,
+      "groupId": "canal-lex-6",
+      "hasApprovedPredictions": true,
+      "lineGroup": "6",
+      "name": "Canal St — 6",
+      "observedStimulusCount": 5,
+      "participantCount": 12,
+      "phase1Stress": 0.767798611111111,
+      "registeredStimulusCount": 5,
+      "safety": 2.6666666666666665,
+      "satisfaction": 0.27569444444444446,
+      "scoreAlgorithmVersion": "phase1-scoring-v1",
+      "sis": 3.045395914879842,
+      "sisComponents": {
+        "comfort": -0.9289168147317501,
+        "safety": -0.8831716977196488,
+        "stress": 1.2333074024284434
+      },
+      "verifiedMediaCount": 5,
+      "warnings": []
+    },
+    {
+      "comfort": 3.4285714285714284,
+      "complexId": "dekalb-ave",
+      "coverage": 0.8571428571428571,
+      "derivedParticipantCount": 14,
+      "derivedScoreCount": 21,
+      "exposureCount": 21,
+      "groupId": "dekalb-bqr",
+      "hasApprovedPredictions": true,
+      "lineGroup": "B/Q/R",
+      "name": "DeKalb Av — B/Q/R",
+      "observedStimulusCount": 6,
+      "participantCount": 14,
+      "phase1Stress": 0.6295059523809524,
+      "registeredStimulusCount": 7,
+      "safety": 3.4285714285714284,
+      "satisfaction": 0.3916666666666667,
+      "scoreAlgorithmVersion": "phase1-scoring-v1",
+      "sis": -1.9155997929067072,
+      "sisComponents": {
+        "comfort": 0.7089585523002142,
+        "safety": 0.5260997923668759,
+        "stress": -0.6805414482396173
+      },
+      "verifiedMediaCount": 5,
+      "warnings": [
+        "INCOMPLETE_VERIFIED_MEDIA"
+      ]
+    },
+    {
+      "comfort": 2.6153846153846154,
+      "complexId": "seventh-ave",
+      "coverage": 1,
+      "derivedParticipantCount": 11,
+      "derivedScoreCount": 13,
+      "exposureCount": 13,
+      "groupId": "seventh-ebd",
+      "hasApprovedPredictions": true,
+      "lineGroup": "E/B/D",
+      "name": "7 Av — E/B/D",
+      "observedStimulusCount": 5,
+      "participantCount": 11,
+      "phase1Stress": 0.7857211538461539,
+      "registeredStimulusCount": 5,
+      "safety": 2.230769230769231,
+      "satisfaction": 0.226025641025641,
+      "scoreAlgorithmVersion": "phase1-scoring-v1",
+      "sis": 4.5807483582963195,
+      "sisComponents": {
+        "comfort": -1.4099711183355434,
+        "safety": -1.6894375982979966,
+        "stress": 1.4813396416627793
+      },
+      "verifiedMediaCount": 5,
+      "warnings": []
+    },
+    {
+      "comfort": 3,
+      "complexId": "spring-st",
+      "coverage": 1,
+      "derivedParticipantCount": 15,
+      "derivedScoreCount": 26,
+      "exposureCount": 26,
+      "groupId": "spring-ce",
+      "hasApprovedPredictions": true,
+      "lineGroup": "C/E",
+      "name": "Spring St — C/E",
+      "observedStimulusCount": 7,
+      "participantCount": 15,
+      "phase1Stress": 0.6216846955128204,
+      "registeredStimulusCount": 7,
+      "safety": 3.1538461538461537,
+      "satisfaction": 0.34421474358974363,
+      "scoreAlgorithmVersion": "phase1-scoring-v1",
+      "sis": -0.39895513134721616,
+      "sisComponents": {
+        "comfort": -0.4077746524943065,
+        "safety": 0.017949014691446417,
+        "stress": -0.7887807691500762
+      },
+      "verifiedMediaCount": 5,
+      "warnings": [
+        "INCOMPLETE_VERIFIED_MEDIA"
+      ]
+    }
+  ]
+}

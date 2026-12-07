@@ -1,0 +1,35 @@
+{
+  "approvedModels": [
+    {
+      "approvedAt": "2026-11-18T15:53:19.530Z",
+      "createdAt": "2026-11-18T15:53:13.470Z",
+      "datasetVersion": "phase1-d5b0ec819c7c",
+      "featureSchemaVersion": "image-baseline-v1",
+      "id": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "modelType": "constant-mean",
+      "status": "approved",
+      "target": "comfort"
+    },
+    {
+      "approvedAt": "2026-11-18T15:53:20.007Z",
+      "createdAt": "2026-11-18T15:53:13.474Z",
+      "datasetVersion": "phase1-d5b0ec819c7c",
+      "featureSchemaVersion": "image-baseline-v1",
+      "id": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "modelType": "constant-mean",
+      "status": "approved",
+      "target": "safety"
+    },
+    {
+      "approvedAt": "2026-11-18T15:53:20.470Z",
+      "createdAt": "2026-11-18T15:53:13.478Z",
+      "datasetVersion": "phase1-d5b0ec819c7c",
+      "featureSchemaVersion": "image-baseline-v1",
+      "id": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "modelType": "constant-mean",
+      "status": "approved",
+      "target": "satisfaction"
+    }
+  ],
+  "schemaVersion": "2.0.0"
+}

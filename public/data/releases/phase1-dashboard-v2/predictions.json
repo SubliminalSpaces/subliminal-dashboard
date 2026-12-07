@@ -1,0 +1,980 @@
+{
+  "predictions": [
+    {
+      "id": "prediction_4efafe08cbf871e8a9ef4bcf",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 1,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_cc57715d0af81748fad1bb93",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.624Z",
+      "stimulusId": 1,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_96b240614bcb16eda3499222",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.621Z",
+      "stimulusId": 1,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_c052ed4cb7bd99863e4ed5dd",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 2,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ec248e15b6db74df2b44f0d4",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.624Z",
+      "stimulusId": 2,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_9e58179a30c89d5787597326",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 2,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_f31616d06205aaff5efcf3e7",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 3,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_bb83985e8a71aca37e3e1933",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 3,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_1e439cba8306c701a0bf782d",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 3,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_732cdb15cffafcdc22a4e65b",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 4,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_71cb1df70a7fa31b9f3a8ae0",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 4,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_512be35e8f7b10c252db8616",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 4,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_9ac30eb666fa57d06fe0a83d",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 5,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_7f76480fc055e32dafbf764b",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 5,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_4a11763d2bfc392c432708ef",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 5,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_35426b2edd68931a0754475b",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 6,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_3bdaecb4457a0247eb84e2ac",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 6,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_7a9a4d4ebb27ebbf6432094f",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 6,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_8e55261b46285eb8a81c12f3",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 7,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_42c713810ecdc116bde98f2c",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 7,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_f7f4a0a9dcf0ae76a4819d80",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 7,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_59c89e92b060896799af4236",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 8,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_6c629b26b5f59498249ebf35",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 8,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_58647a0812e7944900a45b0f",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 8,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ff40f84b4cbaf3809f4e8854",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 9,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_a520b19350f4fc28c439f974",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 9,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_affd268fb1a6ea97f751776c",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 9,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_8d69a6dc1a667c3bf96623d2",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 10,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_3ab68237ba220d84d42ce506",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 10,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_0114e98150816fffd455a374",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 10,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_a40d811bbc29bac8bf1212a2",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 11,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ae4ff52160523edf598c9147",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 11,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_e4136e87f0ee94546a93db2f",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 11,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_d8260fa2adafecc24dd49b13",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 12,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_951962ca5f2d1498cc43e4cd",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 12,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_e36581a31097ae66ea6114b3",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 12,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_3836928bade6d6192e950133",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 13,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_a8b6b995c6cedd5a1993a58b",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 13,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_889bf57a7f0b805f86bb1a01",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 13,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_6baf5cf68c43a5e7fab23641",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 14,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ffb00e0b7a44a6dac9b9bef8",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 14,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_d2446dddb4482045978dbaef",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 14,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_6f612c12131bef25b7260115",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 15,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ff57f7c3d947e75bd2dc32ad",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 15,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_d9b22ae0a33243ddfcc3a606",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 15,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_e3fc6ecfbd302d618a1e228d",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 16,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_8ca29cea7df65e1e49fca188",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 16,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_c61262343ede9b4496954ddf",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 16,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_a13406a598796206d9424af7",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 17,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_997d07ab9d54a41fd1e5fbf1",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 17,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_1b5c99d9e2a3287b7b03e966",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 17,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_6952bd9885806c5f92eda659",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 18,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_926411d2cbaa7bbbf88353e2",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 18,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_2f628dd0c6d7381471298fa8",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 18,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_cf027c6fa6fbb24993f6daa3",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 19,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_a59c3fbfa6ef905768b92de6",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 19,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_7469f20f6ecdf56246b02f90",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 19,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_3f2fa7e52317f88fbd014ce3",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 20,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_9cc4160c6ed655eb1436f2d2",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 20,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_433c30f1606f2e681f298489",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 20,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_8496a8c1f8283048424bcb5a",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 21,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_f346632b3f6e437241dbc4ae",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 21,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_7cb4a76366f607f6091a7607",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 21,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_47d3e6145941b91ef6c55ecf",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 22,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ccfa6d2812b86c3f04ffc3fe",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 22,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_f150a66293ec236ded0eec01",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 22,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_08fd2beefe9c0615f6cbe36d",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.626Z",
+      "stimulusId": 23,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_bb46185795e81f706594fc2b",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 23,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_73edfc4f9e13fbc035b92881",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 23,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_1f35e5fe3479090a151cc32a",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.627Z",
+      "stimulusId": 24,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_8b157597e0a8337d3c8fb59d",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 24,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_f6088b38c395b461e1ad9c1f",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 24,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_ac0f86778420d2d65525004d",
+      "modelId": "model_323ff665-89dc-45d1-8c6f-891fca342e94",
+      "predictedAt": "2026-12-06T20:12:06.627Z",
+      "stimulusId": 25,
+      "values": {
+        "satisfaction": 0.3367610317460317
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_2a0a146da9e4c3c9a2447a3d",
+      "modelId": "model_aa548251-ab45-47e2-a86a-3726d094e8fa",
+      "predictedAt": "2026-12-06T20:12:06.625Z",
+      "stimulusId": 25,
+      "values": {
+        "safety": 3.016190476190476
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    },
+    {
+      "id": "prediction_2d3058e695f95ea542519f0d",
+      "modelId": "model_c2177dae-173f-4829-935f-5ee78512ca5e",
+      "predictedAt": "2026-12-06T20:12:06.623Z",
+      "stimulusId": 25,
+      "values": {
+        "comfort": 3.163904761904762
+      },
+      "warnings": [
+        "CONSTANT_BASELINE",
+        "NO_STIMULUS_SPECIFIC_VARIATION"
+      ]
+    }
+  ],
+  "schemaVersion": "2.0.0"
+}

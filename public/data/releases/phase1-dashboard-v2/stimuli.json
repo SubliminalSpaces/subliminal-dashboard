@@ -1,0 +1,269 @@
+{
+  "schemaVersion": "2.0.0",
+  "stimuli": [
+    {
+      "groupId": "dekalb-bqr",
+      "id": 1,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "dekalb-bqr",
+      "id": 2,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "dekalb-bqr",
+      "id": 3,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "dekalb-bqr",
+      "id": 4,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "dekalb-bqr",
+      "id": 5,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 6,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 7,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 8,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 9,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 10,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 11,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 12,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 13,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 14,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 15,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "seventh-ebd",
+      "id": 16,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "seventh-ebd",
+      "id": 17,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "seventh-ebd",
+      "id": 18,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "seventh-ebd",
+      "id": 19,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "seventh-ebd",
+      "id": 20,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "canal-lex-6",
+      "id": 21,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "canal-lex-6",
+      "id": 22,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "canal-lex-6",
+      "id": 23,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "canal-lex-6",
+      "id": 24,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "canal-lex-6",
+      "id": 25,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "verified",
+      "modality": "image"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 26,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "spring-ce",
+      "id": 27,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "canal-broadway-nq",
+      "id": 28,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "canal-broadway-nq",
+      "id": 29,
+      "logicalLabel": "Canal St (Broadway) - Audio 2",
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 30,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "atlantic-dnr",
+      "id": 31,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "dekalb-bqr",
+      "id": 32,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    },
+    {
+      "groupId": "dekalb-bqr",
+      "id": 33,
+      "logicalLabel": null,
+      "media": null,
+      "mediaVerification": "provisional",
+      "modality": "audio"
+    }
+  ]
+}

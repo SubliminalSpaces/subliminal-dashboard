@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "stationGroups": [
+    {
+      "complexId": "atlantic-barclays",
+      "complexName": "Atlantic Avenue-Barclays Center",
+      "groupId": "atlantic-dnr",
+      "lineGroup": "D/N/R",
+      "name": "Atlantic Av-Barclays Ctr — D/N/R",
+      "officialComplexId": null,
+      "officialStationId": null
+    },
+    {
+      "complexId": "canal-st",
+      "complexName": "Canal Street",
+      "groupId": "canal-broadway-nq",
+      "lineGroup": "N/Q",
+      "name": "Canal St — N/Q",
+      "officialComplexId": null,
+      "officialStationId": null
+    },
+    {
+      "complexId": "canal-st",
+      "complexName": "Canal Street",
+      "groupId": "canal-lex-6",
+      "lineGroup": "6",
+      "name": "Canal St — 6",
+      "officialComplexId": null,
+      "officialStationId": null
+    },
+    {
+      "complexId": "dekalb-ave",
+      "complexName": "DeKalb Avenue",
+      "groupId": "dekalb-bqr",
+      "lineGroup": "B/Q/R",
+      "name": "DeKalb Av — B/Q/R",
+      "officialComplexId": null,
+      "officialStationId": null
+    },
+    {
+      "complexId": "seventh-ave",
+      "complexName": "Seventh Avenue",
+      "groupId": "seventh-ebd",
+      "lineGroup": "E/B/D",
+      "name": "7 Av — E/B/D",
+      "officialComplexId": null,
+      "officialStationId": null
+    },
+    {
+      "complexId": "spring-st",
+      "complexName": "Spring Street",
+      "groupId": "spring-ce",
+      "lineGroup": "C/E",
+      "name": "Spring St — C/E",
+      "officialComplexId": null,
+      "officialStationId": null
+    }
+  ]
+}
