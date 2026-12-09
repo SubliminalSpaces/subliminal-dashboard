@@ -25,7 +25,7 @@ In the Subliminal Engine, validate and approve the release after reviewing priva
 
 The browser reads the active pointer, manifest, station groups and summaries. Station stimuli, approved media, feelings, and model artifacts load on demand. Groups use official IDs when provided and verified against the geography. Six legacy groups have a checked crosswalk, including Canal Street Broadway N/Q (MTA station 19) and Lexington Avenue 6 (station 410) within complex 623. Any unmatched groups remain labeled in Analytics. Suppressed and missing cells are displayed as unavailable.
 
-The supplied engine archive contains schema and source code. No nonsynthetic, approved v2 release was supplied, so the repository ships without observations, model results, or stimulus media. Never add engine databases, participant data, or unapproved media to this public repository.
+The Phase I gallery uses the checked-in release for observations and a pinned copy of the public GitHub stimuli for missing gallery media. Canal photographs originally labeled “Lex” appear in the N/Q gallery per the researcher’s correction. Audio is identified as provisional where the release has no verified recording. Never add engine databases or participant data to this public repository. [Public stimuli repository](https://github.com/Airbus-A330/stimuli-repo)
 
 ## Contributions
 

@@ -24,7 +24,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://tiles.openfreemap.org; media-src 'self'; worker-src 'self'; frame-src https://challenges.cloudflare.com; upgrade-insecure-requests"
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://raw.githubusercontent.com/Airbus-A330/stimuli-repo/; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://tiles.openfreemap.org; media-src 'self' https://raw.githubusercontent.com/Airbus-A330/stimuli-repo/; worker-src 'self'; frame-src https://challenges.cloudflare.com; upgrade-insecure-requests"
         },
         {
           "key": "X-Content-Type-Options",

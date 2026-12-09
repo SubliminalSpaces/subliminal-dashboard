@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { coverageStatus, score, stationOptions } from "./data.js";
 import { Feelings, metricLabels, ScoreGrid } from "./findings.jsx";
 import StationPicker from "./station-picker.jsx";
+import { stimulusMedia } from "./stimulus-media.js";
 import { Empty, RouteBadges, useResource } from "./ui.jsx";
 
 const warnings = {
@@ -16,28 +17,39 @@ const warnings = {
     "Some stimuli lack verified media approved for display.",
 };
 
-function Media({ items, publication }) {
+function Media({ items }) {
   const dialog = useRef(null);
   const [openImage, setOpenImage] = useState(null);
   useEffect(() => {
     if (openImage && dialog.current && !dialog.current.open)
       dialog.current.showModal();
   }, [openImage]);
-  if (!items.length) return <Empty title="No registered stimuli" />;
+  if (!items.length)
+    return <Empty title="No stimuli are listed for this group" />;
   return (
     <>
+      {items.some(({ displayMedia }) => displayMedia.correctedGroup) && (
+        <p className="muted">
+          The researcher identified the Canal Street photographs below as N/Q
+          platform images. Published scores retain the original release
+          grouping.
+        </p>
+      )}
       <ul className="media-list">
         {items.map((item) => {
-          const title = item.logicalLabel ?? `Stimulus ${item.id}`;
-          const thumbnail = publication.media(item.media?.thumbnail);
-          const image = publication.media(item.media?.display);
-          const audio = publication.media(item.media?.audio);
+          const { thumbnail, image, audio, provisionalAudio } =
+            item.displayMedia;
+          const title =
+            item.logicalLabel ??
+            (provisionalAudio ? "Station recording" : `Stimulus ${item.id}`);
           return (
             <li key={item.id}>
               <div className="media-caption">
                 <strong>{title}</strong>
                 <small>
-                  #{item.id} · {item.modality}
+                  {provisionalAudio
+                    ? "Audio · stimulus match provisional"
+                    : `#${item.id} · ${item.modality}`}
                 </small>
               </div>
               {thumbnail && image ? (
@@ -89,9 +101,12 @@ function GroupDetail({ group, summary, publication, statusText }) {
   const load = useCallback(async () => {
     if (view === "observed") return null;
     if (view === "media")
-      return (await publication.json("stimuli.json")).stimuli.filter(
-        (item) => item.groupId === group.groupId,
-      );
+      return (await publication.json("stimuli.json")).stimuli
+        .map((item) => ({
+          ...item,
+          displayMedia: stimulusMedia(publication, item),
+        }))
+        .filter((item) => item.displayMedia.groupId === group.groupId);
     if (view === "feelings")
       return (
         await publication.json("analytics/feelings.json")
@@ -194,24 +209,18 @@ function GroupDetail({ group, summary, publication, statusText }) {
           )}
         </>
       ) : (
-        <LazyFinding
-          key={view}
-          view={view}
-          load={load}
-          publication={publication}
-        />
+        <LazyFinding key={view} view={view} load={load} />
       )}
     </section>
   );
 }
 
-function LazyFinding({ view, load, publication }) {
+function LazyFinding({ view, load }) {
   const result = useResource(load);
   if (result.loading) return <p role="status">Loading research…</p>;
   if (result.error)
     return <Empty title="This research artifact could not be loaded" />;
-  if (view === "media")
-    return <Media items={result.value} publication={publication} />;
+  if (view === "media") return <Media items={result.value} />;
   if (view === "feelings") return <Feelings entry={result.value} />;
   if (!result.value.length)
     return <Empty title="No approved model results for this group" />;
@@ -322,6 +331,7 @@ export default function StationDetails({
             label={`Stations in ${station.complexName} complex`}
             value={station.stationId}
             onSelect={onSelect}
+            browseOnFocus
           />
         </div>
       )}

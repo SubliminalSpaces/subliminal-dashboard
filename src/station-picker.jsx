@@ -29,6 +29,7 @@ export default function StationPicker({
   name,
   required,
   clearLabel,
+  browseOnFocus = false,
 }) {
   const id = useId();
   const listId = `${id}-options`;
@@ -47,8 +48,13 @@ export default function StationPicker({
   const canSearch =
     (query?.replace(/[^a-z0-9]/gi, "").length ?? 0) >= minimumSearchLength;
   const options = useMemo(
-    () => (canSearch ? sorted.filter(stationSearch(query)) : []),
-    [sorted, query, canSearch],
+    () =>
+      canSearch
+        ? sorted.filter(stationSearch(query))
+        : browseOnFocus && !query?.trim()
+          ? sorted
+          : [],
+    [sorted, query, canSearch, browseOnFocus],
   );
   const selected =
     query === null ? items.find(({ id }) => id === selectedValue) : undefined;
@@ -57,8 +63,9 @@ export default function StationPicker({
         .filter(Boolean)
         .join(" · ")
     : (query ?? "");
-  const expanded = open && !disabled && canSearch;
-  const showHint = open && !disabled && query !== null && !canSearch;
+  const canExpand = canSearch || (browseOnFocus && !query?.trim());
+  const expanded = open && !disabled && canExpand;
+  const showHint = open && !disabled && query !== null && !canExpand;
   const active = expanded ? options[activeIndex] : undefined;
   const activeId = active && `${listId}-${active.id}`;
 
@@ -98,7 +105,7 @@ export default function StationPicker({
     switch (event.key) {
       case "ArrowDown":
       case "ArrowUp":
-        if (!canSearch) return;
+        if (!canExpand) return;
         event.preventDefault();
         setOpen(true);
         if (!options.length) return;
@@ -114,7 +121,7 @@ export default function StationPicker({
         if (active) choose(active.id);
         break;
       case "Escape":
-        if (!open || query === null) return;
+        if (!expanded && !showHint) return;
         event.preventDefault();
         setQuery(null);
         close();
