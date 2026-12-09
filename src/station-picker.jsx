@@ -132,7 +132,9 @@ export default function StationPicker({
   return (
     <div className="station-picker">
       <label htmlFor={id}>{label}</label>
-      <div className="station-picker-control">
+      <div
+        className={`station-picker-control${browseOnFocus ? " has-dropdown-toggle" : ""}`}
+      >
         <div className="station-picker-field">
           <input
             ref={input}
@@ -182,6 +184,26 @@ export default function StationPicker({
             </div>
           )}
         </div>
+        {browseOnFocus && (
+          <button
+            type="button"
+            className="station-picker-toggle"
+            aria-label={expanded ? "Hide platforms" : "Show platforms"}
+            aria-expanded={expanded}
+            aria-controls={listId}
+            tabIndex={-1}
+            disabled={disabled}
+            onMouseDown={(event) => event.preventDefault()}
+            onClick={() => {
+              input.current.focus();
+              setQuery(null);
+              if (expanded) close();
+              else setOpen(true);
+            }}
+          >
+            <span aria-hidden="true" />
+          </button>
+        )}
         {clearLabel && selectedValue && (
           <button
             type="button"

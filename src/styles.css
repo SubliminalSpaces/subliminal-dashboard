@@ -1251,6 +1251,35 @@ th small {
   padding: 0;
   font-size: 18px;
 }
+.station-picker-control.has-dropdown-toggle input {
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+}
+.station-picker-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  margin-inline-start: -1px;
+  border: 1px solid var(--strong-line);
+  border-radius: 0 2px 2px 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.station-picker-toggle:hover {
+  border-color: var(--accent);
+}
+.station-picker-toggle span {
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+.station-picker-toggle[aria-expanded="true"] span {
+  transform: translateY(2px) rotate(225deg);
+}
 .station-picker-popup {
   position: absolute;
   z-index: 2;
