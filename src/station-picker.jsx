@@ -132,10 +132,10 @@ export default function StationPicker({
   return (
     <div className="station-picker">
       <label htmlFor={id}>{label}</label>
-      <div
-        className={`station-picker-control${browseOnFocus ? " has-dropdown-toggle" : ""}`}
-      >
-        <div className="station-picker-field">
+      <div className="station-picker-control">
+        <div
+          className={`station-picker-field${browseOnFocus ? " has-chevron" : ""}`}
+        >
           <input
             ref={input}
             id={id}
@@ -158,11 +158,12 @@ export default function StationPicker({
             value={value}
             onFocus={(event) => {
               if (selected) event.currentTarget.select();
-              setOpen(true);
+              if (!browseOnFocus) setOpen(true);
             }}
             onClick={(event) => {
               if (selected) event.currentTarget.select();
-              setOpen(true);
+              if (browseOnFocus && expanded && query === null) close();
+              else setOpen(true);
             }}
             onBlur={() => {
               if (!required) setQuery(null);
@@ -183,27 +184,10 @@ export default function StationPicker({
               <StationRow station={selected} />
             </div>
           )}
+          {browseOnFocus && (
+            <span className="station-picker-chevron" aria-hidden="true" />
+          )}
         </div>
-        {browseOnFocus && (
-          <button
-            type="button"
-            className="station-picker-toggle"
-            aria-label={expanded ? "Hide platforms" : "Show platforms"}
-            aria-expanded={expanded}
-            aria-controls={listId}
-            tabIndex={-1}
-            disabled={disabled}
-            onMouseDown={(event) => event.preventDefault()}
-            onClick={() => {
-              input.current.focus();
-              setQuery(null);
-              if (expanded) close();
-              else setOpen(true);
-            }}
-          >
-            <span aria-hidden="true" />
-          </button>
-        )}
         {clearLabel && selectedValue && (
           <button
             type="button"

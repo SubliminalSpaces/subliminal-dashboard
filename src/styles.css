@@ -1251,44 +1251,30 @@ th small {
   padding: 0;
   font-size: 18px;
 }
-.station-picker-control.has-dropdown-toggle {
-  border: 1px solid var(--strong-line);
+.station-picker-field.has-chevron input,
+.station-picker-field.has-chevron .station-picker-selection {
+  padding-inline-end: 34px;
+}
+.station-picker-field.has-chevron input {
   border-radius: 4px;
-  background: var(--surface);
-}
-.station-picker-control.has-dropdown-toggle:has(:focus-visible) {
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
-}
-.station-picker-control.has-dropdown-toggle input,
-.station-picker-toggle {
-  border: 0;
-  background: transparent;
-}
-.station-picker-control.has-dropdown-toggle :focus-visible {
-  outline: none;
-}
-.station-picker-toggle {
-  display: grid;
-  place-items: center;
-  width: 44px;
   min-height: 44px;
-  padding: 0;
-  border-radius: 0 3px 3px 0;
-  color: var(--muted);
 }
-.station-picker-toggle:hover,
-.station-picker-toggle[aria-expanded="true"] {
-  color: var(--ink);
+.station-picker-field.has-chevron input.has-selection {
+  cursor: pointer;
 }
-.station-picker-toggle span {
-  width: 9px;
-  height: 9px;
+.station-picker-chevron {
+  position: relative;
+  place-self: center end;
+  margin-inline-end: 14px;
+  width: 8px;
+  height: 8px;
   border-right: 2px solid currentColor;
   border-bottom: 2px solid currentColor;
+  color: var(--muted);
+  pointer-events: none;
   transform: translateY(-2px) rotate(45deg);
 }
-.station-picker-toggle[aria-expanded="true"] span {
+.station-picker-field input[aria-expanded="true"] ~ .station-picker-chevron {
   transform: translateY(2px) rotate(225deg);
 }
 .station-picker-popup {
