@@ -1251,9 +1251,22 @@ th small {
   padding: 0;
   font-size: 18px;
 }
-.station-picker-control.has-dropdown-toggle input {
-  border-start-end-radius: 0;
-  border-end-end-radius: 0;
+.station-picker-control.has-dropdown-toggle {
+  border: 1px solid var(--strong-line);
+  border-radius: 4px;
+  background: var(--surface);
+}
+.station-picker-control.has-dropdown-toggle:has(:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.station-picker-control.has-dropdown-toggle input,
+.station-picker-toggle {
+  border: 0;
+  background: transparent;
+}
+.station-picker-control.has-dropdown-toggle :focus-visible {
+  outline: none;
 }
 .station-picker-toggle {
   display: grid;
@@ -1261,14 +1274,12 @@ th small {
   width: 44px;
   min-height: 44px;
   padding: 0;
-  margin-inline-start: -1px;
-  border: 1px solid var(--strong-line);
-  border-radius: 0 2px 2px 0;
-  background: var(--accent-soft);
-  color: var(--accent);
+  border-radius: 0 3px 3px 0;
+  color: var(--muted);
 }
-.station-picker-toggle:hover {
-  border-color: var(--accent);
+.station-picker-toggle:hover,
+.station-picker-toggle[aria-expanded="true"] {
+  color: var(--ink);
 }
 .station-picker-toggle span {
   width: 9px;
@@ -1293,6 +1304,7 @@ th small {
 }
 .complex-stations .station-picker-popup {
   position: static;
+  border-radius: 4px;
 }
 .station-picker-popup ul {
   list-style: none;
@@ -1315,8 +1327,11 @@ th small {
 }
 .station-picker-popup li:hover,
 .station-picker-popup li.active,
-.station-picker-popup li[aria-selected="true"] {
+.station-picker-popup li[aria-selected="true"]:not(.complex-stations li) {
   background: var(--accent-soft);
+}
+.complex-stations .station-picker-popup li[aria-selected="true"] {
+  box-shadow: inset 2px 0 var(--accent);
 }
 .station-picker-location {
   display: flex;
