@@ -643,6 +643,21 @@ textarea {
   background: #bb582e;
   border-color: #bb582e;
 }
+.legend-station.platform {
+  width: 13px;
+  height: 6px;
+  margin-inline: 0;
+  border-radius: 1px;
+}
+.legend-transfer {
+  width: 13px;
+  height: 4px;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 2px;
+  flex: none;
+  transform: rotate(-25deg);
+}
 .legend-station.observed {
   background: #176863;
 }

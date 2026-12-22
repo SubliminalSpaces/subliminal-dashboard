@@ -1,8 +1,13 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Map, Marker, Popup, setWorkerUrl } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { routes, satisfactionColors } from "./data.js";
+import {
+  platformAngles,
+  platformFootprints,
+  platformTransfers,
+} from "./map-platforms.js";
 import {
   colorMapReference,
   showMapReference,
@@ -86,6 +91,13 @@ export default function NetworkMap({
   const initialTheme = useRef(theme);
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
+  const angles = useMemo(
+    () =>
+      geography
+        ? platformAngles(geography.stations.features, geography.tracks.features)
+        : new globalThis.Map(),
+    [geography],
+  );
   useEffect(() => {
     currentSelect.current = onSelect;
   }, [onSelect]);
@@ -120,6 +132,14 @@ export default function NetworkMap({
               data: geography.stations,
               promoteId: "stationId",
             },
+            transfer: {
+              type: "geojson",
+              data: { type: "FeatureCollection", features: [] },
+            },
+            platform: {
+              type: "geojson",
+              data: { type: "FeatureCollection", features: [] },
+            },
           },
           layers: [
             {
@@ -147,6 +167,17 @@ export default function NetworkMap({
               paint: {
                 "line-width": 1.2,
                 "line-dasharray": [3, 2],
+              },
+            },
+            {
+              id: "platform",
+              type: "fill",
+              source: "platform",
+              minzoom: 15,
+              paint: {
+                "fill-color": colors.shore,
+                "fill-opacity": 0.75,
+                "fill-outline-color": colors.border,
               },
             },
             {
@@ -184,6 +215,44 @@ export default function NetworkMap({
                   4.4,
                 ],
                 "line-opacity": 0.9,
+              },
+            },
+            {
+              id: "transfer-outline",
+              type: "line",
+              source: "transfer",
+              minzoom: 12,
+              layout: { "line-cap": "round", "line-join": "round" },
+              paint: {
+                "line-color": colors.border,
+                "line-width": [
+                  "interpolate",
+                  ["linear"],
+                  ["zoom"],
+                  12,
+                  4.2,
+                  17,
+                  6.2,
+                ],
+              },
+            },
+            {
+              id: "transfer",
+              type: "line",
+              source: "transfer",
+              minzoom: 12,
+              layout: { "line-cap": "round", "line-join": "round" },
+              paint: {
+                "line-color": colors.dots,
+                "line-width": [
+                  "interpolate",
+                  ["linear"],
+                  ["zoom"],
+                  12,
+                  2.4,
+                  17,
+                  4,
+                ],
               },
             },
             {
@@ -333,9 +402,11 @@ export default function NetworkMap({
     map.setPaintProperty("shore", "line-color", colors.shore);
     map.setPaintProperty("service-halo", "line-color", colors.routeHalo);
     map.setPaintProperty("station", "circle-stroke-color", colors.border);
-    map.setPaintProperty(
-      "station",
-      "circle-color",
+    map.setPaintProperty("platform", "fill-color", colors.shore);
+    map.setPaintProperty("platform", "fill-outline-color", colors.border);
+    map.setPaintProperty("transfer-outline", "line-color", colors.border);
+    map.setPaintProperty("transfer", "line-color", colors.dots);
+    const stationColor =
       metric === "coverage"
         ? [
             "match",
@@ -369,16 +440,21 @@ export default function NetworkMap({
                 ],
                 colors.dots,
               ]
-            : colors.dots,
-    );
+            : colors.dots;
+    map.setPaintProperty("station", "circle-color", stationColor);
   }, [loaded, metric, theme]);
 
   useEffect(() => {
     if (!loaded) return;
     const map = mapRef.current;
+    map.getSource("station").setData({
+      type: "FeatureCollection",
+      features: renderedStations,
+    });
     map
-      .getSource("station")
-      .setData({ type: "FeatureCollection", features: renderedStations });
+      .getSource("platform")
+      .setData(platformFootprints(renderedStations, angles));
+    map.getSource("transfer").setData(platformTransfers(renderedStations));
     const routeFilter = service
       ? [
           "in",
@@ -393,7 +469,7 @@ export default function NetworkMap({
       "line-opacity",
       metric === "network" ? 0.9 : 0.44,
     );
-  }, [loaded, service, borough, metric, renderedStations]);
+  }, [loaded, service, borough, metric, renderedStations, angles]);
 
   useEffect(() => {
     if (!loaded) return;

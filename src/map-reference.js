@@ -9,11 +9,11 @@ const serviceClasses = ["service"];
 export const streetGlyphs = `${streetOrigin}/fonts/{fontstack}/{range}.pbf`;
 
 const lineLayers = [
-  ["reference-service-roads", serviceClasses, 14, [0.35, 0.85]],
-  ["reference-neighborhood-streets", neighborhoodClasses, 13, [0.6, 1.35]],
-  ["reference-collectors", collectorClasses, 12, [0.85, 2.15]],
-  ["reference-arterials", arterialClasses, 11, [1.1, 3.25]],
-  ["reference-highways", highwayClasses, 10.5, [1.55, 4.7]],
+  ["reference-service-roads", serviceClasses, 14, [0.35, 0.7, 1.2]],
+  ["reference-neighborhood-streets", neighborhoodClasses, 13, [0.6, 1.35, 2.6]],
+  ["reference-collectors", collectorClasses, 12, [0.85, 2.4, 6]],
+  ["reference-arterials", arterialClasses, 11, [1.1, 4.5, 15]],
+  ["reference-highways", highwayClasses, 10.5, [1.55, 7.5, 27]],
 ];
 const labelLayers = [
   [
@@ -42,7 +42,7 @@ export function showMapReference(map, visible) {
       type: "vector",
       url: `${streetOrigin}/planet`,
     });
-    for (const [id, classes, minzoom, [thin, thick]] of lineLayers) {
+    for (const [id, classes, minzoom, [thin, middle, thick]] of lineLayers) {
       map.addLayer(
         {
           id,
@@ -59,6 +59,8 @@ export function showMapReference(map, visible) {
               ["zoom"],
               minzoom,
               thin,
+              15,
+              middle,
               17,
               thick,
             ],

@@ -98,6 +98,14 @@ function Legend({ metric, measure, publication }) {
             Station location
           </div>
           <div className="legend-item">
+            <i className="legend-station platform" />
+            Approximate platform
+          </div>
+          <div className="legend-item">
+            <i className="legend-transfer" />
+            Station complex transfer
+          </div>
+          <div className="legend-item">
             <i className="legend-station selected" />
             Selected station
           </div>
